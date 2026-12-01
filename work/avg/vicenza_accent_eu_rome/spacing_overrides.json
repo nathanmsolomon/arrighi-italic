@@ -1,0 +1,12 @@
+{
+ "è": {
+  "lsb": 0.13,
+  "rsb": -0.62,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=4; sides = the plain e's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ },
+ "ù": {
+  "lsb": 0.41,
+  "rsb": 2.82,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=2; sides = the plain u's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "scale": {
+  "epistoladeltriss00tris": 0.836,
+  "lasophonisbadelt00tris": 1.174
+ },
+ "letters": {
+  "ſt": "work/avg/epistoladeltriss00tris_rome",
+  "v": "work/avg/epistoladeltriss00tris_rome",
+  "G": "work/avg/epistoladeltriss00tris_rome",
+  "z": "work/avg/epistoladeltriss00tris_rome",
+  "j": "work/avg/epistoladeltriss00tris_rome",
+  "ç": "work/avg/epistoladeltriss00tris_ccedilla_rome",
+  "ε": "work/avg/epistoladeltriss00tris_rome",
+  "ω": "work/avg/epistoladeltriss00tris_rome",
+  "Ω": "work/avg/epistoladeltriss00tris_rome",
+  "p": "work/avg/lasophonisbadelt00tris_rome",
+  "q": "work/avg/lasophonisbadelt00tris_rome",
+  "'": "work/avg/epistoladeltriss00tris_chars_rome",
+  "=": "work/avg/epistoladeltriss00tris_chars_rome",
+  "Z": "work/avg/epistoladeltriss00tris_chars_rome",
+  "k": "work/avg/epistoladeltriss00tris_chars_rome",
+  "ki": "work/avg/epistoladeltriss00tris_chars_rome",
+  "Σ": "work/avg/columbia_rome",
+  "Ʒ": "work/avg/columbia_rome",
+  "Є": "work/avg/columbia_rome",
+  "tt": "work/avg/ARes06407_lig_rome",
+  "gg": "work/avg/epistoladeltriss00tris_lig_rome",
+  "à": "work/avg/epistoladeltriss00tris_accent_rome",
+  "ò": "work/avg/epistoladeltriss00tris_accent_rome",
+  "ì": "work/avg/epistoladeltriss00tris_accent_rome",
+  "ὲ": "work/avg/epistoladeltriss00tris_accent_rome",
+  "è": "work/avg/sophonisba_accent_e_rome",
+  "ù": "work/avg/vicenza_accent_eu_rome"
+ }
+}

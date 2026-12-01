@@ -1,0 +1,12 @@
+{
+ "j": {
+  "lsb": -1.41,
+  "rsb": 4.15,
+  "why": "Nov 5, vicenza_sides.py: x-band rule from Rome i (body -0.84 px from the band's left ink, +4.15 from its right; adv 15.7, Rome i 16.5). The page pairs are too few or measure from a cut ink-left that wanders with the descender foot."
+ },
+ "Ω": {
+  "lsb": 2.6,
+  "rsb": 2.6,
+  "why": "Nov 5, vicenza_sides.py: 1 pair; round capital, spacing.py's round-side prior on both sides."
+ }
+}

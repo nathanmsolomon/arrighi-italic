@@ -1,0 +1,22 @@
+{
+ "à": {
+  "lsb": 0.1,
+  "rsb": 1.03,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=184; sides = the plain a's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ },
+ "ì": {
+  "lsb": 0.09,
+  "rsb": -8.85,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=19; sides = the plain i's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ },
+ "ò": {
+  "lsb": 1.3,
+  "rsb": 0.51,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=194; sides = the plain o's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ },
+ "ὲ": {
+  "lsb": 1.87,
+  "rsb": -3.27,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=282; sides = the plain ε's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ }
+}

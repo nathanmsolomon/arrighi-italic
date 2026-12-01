@@ -1,0 +1,7 @@
+{
+ "è": {
+  "lsb": 0.13,
+  "rsb": 1.13,
+  "why": "Nov 11: accented sort cut whole (cut_accented.py), n=1; sides = the plain e's measured sides, applied to the letter part (the grave overhangs). Estimate."
+ }
+}

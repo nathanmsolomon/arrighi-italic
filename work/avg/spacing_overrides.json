@@ -1,0 +1,30 @@
+{
+ "g": {
+  "lsb": -18.7,
+  "why": "Nov 5: only 15 pairs measure g's left side (its loop reaches under the letter before, so that letter is seldom cut). They split: ng eg ag cg at -17 to -27 px (median -18.7, as the first solve found) and misread mg ſg fig ſig near 0. spacing.py's outlier pass drops both groups and the weak lsb~rsb prior wins (-0.3). Right side (adv - lsb) kept as solved from 250 pairs."
+ },
+ "ꝙ": {
+  "lsb": 1.6,
+  "rsb": 1.6,
+  "why": "Nov 5: the stroked q (quod/quia) and its tilde form stand as words of their own, so almost no letter abuts them (1 and 7 pairs, solved to negative advances). Both sides set to the plain q's right sidebearing (1.6 px): word spaces then come out as for any other word."
+ },
+ "ꝙ̃": {
+  "lsb": 1.6,
+  "rsb": 1.6,
+  "why": "Nov 5: the stroked q (quod/quia) and its tilde form stand as words of their own, so almost no letter abuts them (1 and 7 pairs, solved to negative advances). Both sides set to the plain q's right sidebearing (1.6 px): word spaces then come out as for any other word."
+ },
+ "y": {
+  "lsb": -5.6,
+  "why": "Nov 5: only 2 pairs measure y's left side (uy -8.1, Dy -2.3 px); the solve fell back to the prior (+2.0) and Word showed 'Chel ys'. Set from the average instead: y's tail reaches 6.75 px left of its upper-left arm, and the arm sits like u's left stem (u: 0.75 px past its ink-left, lsb 0.4), so lsb = 1.15 - 6.75 = -5.6. The same rule gives g's measured -18.7 within 1 px."
+ },
+ "C.sw": {
+  "lsb": 2.6,
+  "rsb": -15.1,
+  "why": "Nov 5: the swash C's top hook reaches over the next letter, so seg_ocr never cut that letter and spacing.py has 1 pair. Right side measured on the page instead (measure_after.py: 241 swash C + o, next letter's ink-left minus o's lsb, median r 27.7 px, quartiles 26.7..27.7) -> rsb -15.1 (the hook kerns). Left side as the roman C's (2.6 px, spacing.py's round-side prior)."
+ },
+ ".": {
+  "lsb": 3.1,
+  "rsb": 3.1,
+  "why": "Nov 5 late night: the Coryciana sets a space before a verse-ending full stop ('manuum .', 'Dei .': ink gap median 18 px over 15 pairs, comma 4 px over 1048), so the solved lsb (19.1 px) measures the compositor's space, not the sort (as spacing.py already skips pairs before : ; ? !). Both sides set to the comma's left side (3.1 px, 782 pairs); type a space before it for the Coryciana look. The full stop itself was re-averaged Nov 5 from 41 real points (split_sort.py: 33 of tri1's '.' cuts were commas, moved to ','; 17 junk to '.?')."
+ }
+}

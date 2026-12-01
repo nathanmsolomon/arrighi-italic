@@ -1,0 +1,12 @@
+{
+ "p": {
+  "lsb": -15.0,
+  "rsb": 3.44,
+  "why": "Nov 5, vicenza_sides.py: x-band rule from Rome p (body -0.25 px from the band's left ink, +3.44 from its right; adv 30.9, Rome p 28.4). The page pairs are too few or measure from a cut ink-left that wanders with the descender foot."
+ },
+ "q": {
+  "lsb": -9.33,
+  "rsb": 1.09,
+  "why": "Nov 5, vicenza_sides.py: x-band rule from Rome q (body +0.83 px from the band's left ink, +1.09 from its right; adv 24.5, Rome q 25.0). The page pairs are too few or measure from a cut ink-left that wanders with the descender foot."
+ }
+}

@@ -1,0 +1,15 @@
+# scans, OCR output, cut letters and averages are made locally by the scripts, never committed
+source/
+/work/*
+!/work/vicenza/
+/work/vicenza/*
+!/work/vicenza/sources.json
+!/work/vicenza/SOURCES.md
+!/work/avg/
+/work/avg/*
+!/work/avg/spacing_overrides.json
+!/work/avg/*/
+/work/avg/*/*
+!/work/avg/*/spacing_overrides.json
+__pycache__/
+*.pyc
