@@ -34,10 +34,23 @@ average, is **missing**: it is not drawn, composed from other letters, or mirror
 italic capitals of this period are upright roman-style capitals, as printed. Arabic figures
 are missing from both fonts (the books print too few of them).
 
+## Installing
+
+Download the fonts from the **[Releases](https://github.com/nathanmsolomon/arrighi-italic/releases)**
+page: one zip of TrueType fonts, one of OpenType, each with installation notes.
+
+Install **one** of the two sets, not both: they share font names, and with both installed an
+application may pick either.
+
+- **Microsoft Word and Office: use the TrueType set** (`fonts/ttf/` here). Word lays out text in
+  OpenType fonts with PostScript (CFF) outlines in another font.
+- **Everything else** (InDesign, Affinity, LibreOffice, macOS, the web): the OpenType set
+  (`fonts/*.otf`), the reference versions.
+
 ## Using the fonts
 
-Install `fonts/*.otf` (or `fonts/ttf/*.ttf` for Microsoft Word). The fonts set the long s (ſ)
-and Arrighi's ligature sorts through the standard ligatures feature, which is on by default.
+The fonts set the long s (ſ) and Arrighi's ligature sorts through the standard ligatures
+feature, which is on by default.
 
 Arrighi 1524 also has:
 
