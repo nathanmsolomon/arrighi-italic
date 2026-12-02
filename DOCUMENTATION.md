@@ -96,6 +96,8 @@ with other books scaled by their median x-height.
 | Arrighi 1524 | *Coryciana* (Seville), *Epistola* and *Sophonisba* (Getty; Vicenza forms with ss03) | **0.787** | 0.735 | 83 of 94 |
 | Arrighi 1526 | *Apologi* (BNC Firenze) | **0.788** | 0.728 | 49 of 53 |
 | Arrighi 1526 | *Specchio di Esopo* (Google scan), on its own | 0.749 | 0.813 | 44 |
+| Arrighi 1524 Impression | as Arrighi 1524 | **0.761** | 0.735 | 83 of 94 |
+| Arrighi 1526 Impression | *Apologi* | **0.776** | 0.728 | 49 of 53 |
 
 Punctuation, the apostrophe and the double hyphen are too small to measure this way. The swash C,
 the flicked e and Z have no OCR labels to measure them against.
@@ -105,6 +107,22 @@ are from each other. Its scan has about half the *Apologi*'s resolution (x-heigh
 62), and its impressions are heavier and blurrier, which makes them agree with each other more.
 It was pooled into Arrighi 1526 at a lower weight than the *Apologi*. Every glyph's numbers are
 in the catalogue (`specimen/Arrighi_catalogue.pdf`, `specimen/catalogue.json`).
+
+## 6a. The Impression versions
+
+Arrighi 1524 Impression and Arrighi 1526 Impression (`scripts/impression_fonts.sh`, `build.py
+--variant=impression`) take one real impression of each sort instead of the average: the one that
+departs least from the consensus, which `average.py` keeps beside each average. Before it is
+traced, it is registered onto the averaged glyph (shifts of up to 4 scan px, best overlap). It is
+then thresholded to the mean ink area of the real impressions, and only ink that touches the
+averaged letter is kept, so a speck from the next line or a neighbour's edge drops out. Nothing
+is smoothed or repaired: the impression's own grain, ink spread and wear stay. Sidebearings, body
+and italic angle are the averaged font's, so the two versions set line for line alike.
+
+Every chosen impression overlaps its average by 0.68 or more (`work/impression/review_*.png`
+put each over its average). The lowest are Arrighi 1524's ff, f and j (0.68 to 0.72, a tail or
+stem a little broken in that impression) and Arrighi 1526's v (0.70). An impression can be
+replaced by another real one after review (`work/impression/picks.json`); none has been yet.
 
 ## 7. What is missing
 

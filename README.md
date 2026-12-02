@@ -14,7 +14,7 @@ on his pages, not redrawn.
 
 ![Arrighi 1526 specimen](specimen/Arrighi1526_specimen.png)
 
-**Version 0.900: a preview.** There are enough letters to set text in the languages the books
+**Version 0.910: a preview.** There are enough letters to set text in the languages the books
 used (Latin and Italian). The gaps are listed below.
 
 ## The fonts
@@ -22,19 +22,26 @@ used (Latin and Italian). The gaps are listed below.
 | Family | Base book | Body (line pitch) | Glyphs | Fidelity: font vs print (print vs print) |
 |---|---|---|---|---|
 | Arrighi 1524 | *Coryciana*, Rome 1524 (Seville copy); Trissino's *Epistola* and *Sophonisba*, Vicenza 1529 (Getty copies) | ~18.5 pt | 99 | **0.787** (0.735) |
+| Arrighi 1524 Impression | the same | ~18.5 pt | 99 | **0.761** (0.735) |
 | Arrighi 1526 | Collenuccio, *Apologi*, Rome 1526 (BNC Firenze copy) | ~22.7 pt | 55 | **0.788** (0.728) |
+| Arrighi 1526 Impression | the same | ~22.7 pt | 55 | **0.776** (0.728) |
 
-Every glyph is the shape of the type itself, estimated by registering and averaging every
-usable impression of that sort. Most letters of Arrighi 1524 are averaged from 70 to 85
-impressions in the *Coryciana*. Trissino's ε and ω are averaged from more than 1,000 each.
+Each font comes in two versions:
+
+- **Arrighi 1524**, **Arrighi 1526**: the shape of the type itself, estimated by registering
+  and averaging every usable impression of each sort. Most letters of Arrighi 1524 are
+  averaged from 70 to 85 impressions in the *Coryciana*. Trissino's ε and ω are averaged from
+  more than 1,000 each.
+- **Arrighi 1524 Impression**, **Arrighi 1526 Impression**: one real, typical impression of
+  each sort, as it printed, with its ink spread and wear. The two versions share their spacing,
+  body and italic angle, so a text sets line for line alike in either.
+
+![Arrighi 1524 Impression specimen](specimen/Arrighi1524Impression_specimen.png)
 
 Fidelity is the median overlap (IoU) between each letter of the font and its printed
-impressions. In both fonts it beats the overlap of the impressions with each other. The pages
+impressions. In all four fonts it beats the overlap of the impressions with each other. The pages
 were read by OCR, not transcribed by hand. See DOCUMENTATION.md for how that affects the
 measurement and for the one source where the font scores lower.
-
-There is no "Impression" version (one real, typical impression of each sort) as there is for the
-other revivals listed under Credits. It may follow.
 
 ## Partial fonts, on purpose
 
@@ -89,7 +96,7 @@ pick either.
 
 ## Repository
 
-- `fonts/`: the two OpenType (CFF) fonts; `fonts/ttf/`: the same with TrueType outlines;
+- `fonts/`: the four OpenType (CFF) fonts; `fonts/ttf/`: the same with TrueType outlines;
   `fonts/COVERAGE.md`: every character in each font.
 - `specimen/`: a specimen and the catalogue (PDF, with their Typst sources), the per-glyph
   numbers in `catalogue.json`, and the specimen images above.
@@ -112,6 +119,7 @@ they are averages of the printed letters, not redrawings.
 
 ## Changes
 
+- **0.910** (December 2026): the Impression versions of both fonts. The averaged fonts are unchanged.
 - **0.900** (December 2026): first public version, a preview.
 
 ## Credits

@@ -1,7 +1,8 @@
 """Make the release copies of the pilot fonts (Dec 1 2026; run by make_release.sh).
 
 Usage: python -I -X utf8 release_fonts.py <in.otf> <out.otf> --family="Arrighi 1524" --url=<repo url>
-         [--version=0.900] [--drop=Sigma,uni01B7,uni0404] [--desc="..."]
+         [--version=0.900] [--drop=Sigma,uni01B7,uni0404] [--desc="..."] [--rfn="Arrighi 1524"]
+- --rfn: the Reserved Font Name, when it is not the family (the Impression fonts reserve the base name)
 
 - --drop: glyphs left out of the release (the Columbia specimen sheet's Σ Ʒ Є until its terms of use
   are confirmed). They are removed with fontTools.subset, keeping every layout feature, name and
@@ -36,7 +37,7 @@ if drop:
 
 style = "Italic"
 ps = fam.replace(" ", "") + "-" + style
-recs = {0: f'Copyright (c) 2026, Nathan Solomon ({url}), with Reserved Font Name "{fam}".',
+recs = {0: f'Copyright (c) 2026, Nathan Solomon ({url}), with Reserved Font Name "{opts.get('rfn', fam)}".',
         1: fam, 2: style, 3: f"{version};{ps}", 4: f"{fam} {style}", 5: f"Version {version}", 6: ps,
         10: opts.get("desc", ""), 11: url,
         13: "This Font Software is licensed under the SIL Open Font License, Version 1.1. "

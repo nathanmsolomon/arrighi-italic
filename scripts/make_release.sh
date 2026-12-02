@@ -17,7 +17,7 @@ L=../_typelib
 OCR=../"Ligature OCR"
 REPO_URL=${REPO_URL:-https://github.com/nathanmsolomon/arrighi-italic}
 REPO=$(basename "$REPO_URL")
-VERSION=${VERSION:-0.900}
+VERSION=${VERSION:-0.910}   # 0.910 (Dec 2): + the Impression versions
 COLUMBIA=${COLUMBIA:-0}
 mkdir -p $R
 rm -rf $R/fonts $R/specimen $R/scripts $R/lib $R/work
@@ -35,11 +35,22 @@ $PY scripts/release_fonts.py fonts/Arrighi1524-Italic.otf $R/fonts/Arrighi1524-I
 $PY scripts/release_fonts.py fonts/Arrighi1526-Italic.otf $R/fonts/Arrighi1526-Italic.otf \
   --family="Arrighi 1526" --url="$REPO_URL" --version=$VERSION \
   --desc="Ludovico degli Arrighi's later italic (Collenuccio, Apologi and Specchio di Esopo, 1526). Each glyph is the registered average of real printed impressions; letters without reliable impressions are left out. 1000 units = the measured body."
-$PY $L/make_ttf.py $R/fonts/ttf $R/fonts/Arrighi1524-Italic.otf $R/fonts/Arrighi1526-Italic.otf
+# Dec 2: the Impression versions (scripts/impression_fonts.sh builds them): one real, typical impression
+# of each sort; same metrics, body and angle as the averaged fonts; the base names stay the reserved ones
+$PY scripts/release_fonts.py fonts/impression/Arrighi1524ImpressionPilot-Italic.otf $R/fonts/Arrighi1524Impression-Italic.otf \
+  --family="Arrighi 1524 Impression" --rfn="Arrighi 1524" --url="$REPO_URL" --version=$VERSION $DROP \
+  --desc="Ludovico degli Arrighi's first italic (Rome 1524; Vicenza 1529 forms in ss03, Trissino's letters), Impression version: each glyph is one real, typical printed impression of its sort, with its ink spread and wear; spacing, body and angle as Arrighi 1524."
+$PY scripts/release_fonts.py fonts/impression/Arrighi1526ImpressionPilot-Italic.otf $R/fonts/Arrighi1526Impression-Italic.otf \
+  --family="Arrighi 1526 Impression" --rfn="Arrighi 1526" --url="$REPO_URL" --version=$VERSION \
+  --desc="Ludovico degli Arrighi's later italic (Collenuccio, 1526), Impression version: each glyph is one real, typical printed impression of its sort, with its ink spread and wear; spacing, body and angle as Arrighi 1526."
+$PY $L/make_ttf.py $R/fonts/ttf $R/fonts/Arrighi1524-Italic.otf $R/fonts/Arrighi1526-Italic.otf \
+  $R/fonts/Arrighi1524Impression-Italic.otf $R/fonts/Arrighi1526Impression-Italic.otf
 
 echo "== specimens + coverage"
 $PY scripts/specimen.py $R/fonts/Arrighi1524-Italic.otf $R/specimen/Arrighi1524_specimen.png 1524
 $PY scripts/specimen.py $R/fonts/Arrighi1526-Italic.otf $R/specimen/Arrighi1526_specimen.png 1526
+$PY scripts/specimen.py $R/fonts/Arrighi1524Impression-Italic.otf $R/specimen/Arrighi1524Impression_specimen.png 1524
+$PY scripts/specimen.py $R/fonts/Arrighi1526Impression-Italic.otf $R/specimen/Arrighi1526Impression_specimen.png 1526
 $PY - "$R" <<'EOF'
 import sys, os, unicodedata
 from fontTools.ttLib import TTFont
@@ -93,7 +104,7 @@ echo "== fidelity + catalogue + specimen PDF"
 # Dec 2: as the other revivals: per-glyph fidelity, then catalogue.typ / specimen.typ, compiled by Typst
 # against the release fonts only (no system fonts, so nothing can fall back)
 TYPST=${TYPST:-../typst/typst.exe}
-sh scripts/fidelity_release.sh $R | grep -E "font vs|impression vs"
+sh scripts/fidelity_release.sh $R | grep -E "^==|font vs|impression vs"
 $PY scripts/catalogue.py $R
 for t in catalogue specimen; do "$TYPST" compile --ignore-system-fonts --font-path $R/fonts $R/specimen/$t.typ $R/specimen/Arrighi_$t.pdf; done
 echo "wrote specimen/Arrighi_catalogue.pdf, Arrighi_specimen.pdf"

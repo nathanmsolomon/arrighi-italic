@@ -85,6 +85,9 @@ ls -d "$PWD"/work/spacing/ita-bnc-mag-00000616-001/n* > work/avg/later1526/spaci
 python -I -X utf8 lib/spacing.py work/avg/later1526/font 0 @work/avg/later1526/spacing_dirs_ita-bnc-mag-00000616-001.txt
 python -I -X utf8 scripts/build.py work/avg/later1526/font fonts/later1526/Arrighi1526Pilot-Italic.otf --pitch=189 --space=137 --dots="i,j,?,;,:,!"
 
+# the Impression versions: one real impression per sort, same metrics (and review sheets)
+sh scripts/impression_fonts.sh
+
 # release names, TrueType copies, coverage, fidelity, catalogue and specimen
 sh scripts/make_release.sh
 ```

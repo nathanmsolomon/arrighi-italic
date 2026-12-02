@@ -4,6 +4,7 @@ Usage: python -I -X utf8 build.py <avg dir> <out.otf> [--pitch=103.2] [--space=1
          [--family="Arrighi 1524"] [--extra=<avg dir>,...]
          [--vicenza=work/vicenza/sources.json]   (Vicenza forms as .vic in ss03 + Trissino's letters)
          [--dots=i,j,?] [--desc=...]   (dots=i,j,?: these letters keep detached parts the threshold drops (the i dot); desc: name-table text)
+         [--variant=impression [--picks=work/impression/picks.json]]   (Dec 2: the Impression version, see impression_mask)
 
 Traced, not fitted (the user's choice, Nov 5: the two looked identical). Steps per letter, as
 in Caslon: blur 1.5 px, threshold to the real impressions' ink area, open counters the average
@@ -146,9 +147,60 @@ def clean(mask):
     return np.isin(lab, [i for i in range(1, n) if st[i, 4] > max(150, 0.02 * big)])
 
 
+IMPRESSION = False   # --variant=impression
+IMP_PICK = {}        # --picks=<json>: "<avg dir name>/<gid>" -> another real impression (png, on the average's canvas)
+imp_log = []
+
+
+def impression_mask(src, gid, v, cmask, pick=None):
+    """The Impression version (Dec 2 2026, as Caslon/Colines/Kis): one real, typical impression of the
+    sort instead of the average. average.py saved it as inst_<gid>.png on the average's canvas (the
+    impression that departs least from the consensus; or `pick`, chosen by eye in review). It is
+    registered onto the averaged glyph (integer shifts up to 4 scan px, best overlap), thresholded to
+    the real impressions' mean ink area, and only components touching the averaged glyph are kept
+    (a speck from the line above, a neighbour's edge). Sidebearings, body and italic angle stay the
+    averaged font's, so the two versions set line for line alike."""
+    p = pick or os.path.join(src, f"inst_{gid}.png")
+    b = cv2.imread(p, -1)
+    if b is None:
+        return None, 0.0, (0, 0)
+    b = b.astype(np.float32) / (65535 if b.dtype == np.uint16 else 255)
+    if b.shape != cmask.shape:
+        return None, 0.0, (0, 0)
+    up = 4
+    thr = _thr_for_area(b, v["target_area"]) if v.get("target_area") else 0.5
+    raw = b > thr
+    if not raw.any():
+        return None, 0.0, (0, 0)
+    best = (-1.0, 0, 0)
+    R = 4 * up
+    ys, xs = np.nonzero(raw | cmask)   # search on the letter's own box (+R), not the whole canvas
+    y0, y1 = max(0, ys.min() - R), min(raw.shape[0], ys.max() + R + 1)
+    x0, x1 = max(0, xs.min() - R), min(raw.shape[1], xs.max() + R + 1)
+    rc, cc = raw[y0:y1, x0:x1], cmask[y0:y1, x0:x1]
+    for dy in range(-R, R + 1, 2):
+        for dx in range(-R, R + 1, 2):
+            s = np.roll(np.roll(rc, dy, 0), dx, 1)
+            iou = (s & cc).sum() / ((s | cc).sum() + 1e-9)
+            if iou > best[0]:
+                best = (iou, dy, dx)
+    iou, dy, dx = best
+    b = np.roll(np.roll(b, dy, 0), dx, 1)
+    m = b > thr
+    near = cv2.dilate(cmask.astype(np.uint8), np.ones((3 * up, 3 * up), np.uint8)).astype(bool)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m.astype(np.uint8), 8)
+    m = np.isin(lab, [i for i in range(1, n) if near[lab == i].any() and st[i, 4] >= 40])
+    m = clean(m)
+    return m, float(iou), (int(dx), int(dy))
+
+
 def main():
+    global IMPRESSION, IMP_PICK
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opts = dict(a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--") and "=" in a)
+    IMPRESSION = opts.get("variant") == "impression"
+    if opts.get("picks") and os.path.exists(opts["picks"]):
+        IMP_PICK = {k: os.path.join(os.path.dirname(HERE), p) for k, p in json.load(open(opts["picks"], encoding="utf-8")).items()}
     avg, outp = args
     pitch = float(opts.get("pitch", 103.2)); k = UPM / pitch
     fam = opts.get("family", "Arrighi 1524")
@@ -213,7 +265,15 @@ def main():
             if name == "gravecomb":   # a mark: no advance; its solved lsb puts it over the letter before
                 adv = 0
             dx = m["lsb"] * k - inkleft * ku
-            pen = T2CharStringPen(adv, None); path = trace(mask, "clean"); mat = (ku, 0, 0, -ku, dx, base_row * ku)
+            variant = "clean"; cmask = mask
+            if IMPRESSION:
+                imask, iou, sh = impression_mask(src, gid, v, mask, IMP_PICK.get(f"{os.path.basename(os.path.normpath(src))}/{gid}"))
+                if imask is None:
+                    print(f"IMP {ch}: no usable impression, left out of the Impression font"); continue
+                mask, variant = imask, "impression"
+                imp_log.append({"ch": ch, "name": name, "dir": os.path.relpath(src, os.path.dirname(HERE)).replace("\\", "/"),
+                                "gid": gid, "iou": round(iou, 3), "shift": sh})
+            pen = T2CharStringPen(adv, None); path = trace(mask, variant); mat = (ku, 0, 0, -ku, dx, base_row * ku)
             draw(path, TransformPen(pen, mat))
             if name == "parenright":
                 paren = (path, mat)
@@ -228,7 +288,7 @@ def main():
                 lows.append((base_row - ys[-1]) * ku)
             highs.append((base_row - ys[0]) * ku); all_lows.append((base_row - ys[-1]) * ku); deep_.append(((base_row - ys[-1]) * ku, name, v.get('n')))
             if ch == "l":
-                angle = italic_angle(mask)
+                angle = italic_angle(cmask)   # from the average, so both versions share one angle
             print(f"{ch:4} {name:16} adv {adv:4}  n {v['n']}")
     for lig, (nm, uni) in STAND_INS.items():
         if lig in cs and nm not in cs:
@@ -290,6 +350,10 @@ def main():
                                   .replace("{mark}", mark))
     fb.save(outp)
     print("saved", outp, len(order), "glyphs")
+    if IMPRESSION:   # which impression each glyph is, and how well it sat on the average: the review sheet reads this
+        json.dump(imp_log, open(os.path.splitext(outp)[0] + ".impressions.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        low = [f"{r['ch']} {r['iou']:.2f}" for r in sorted(imp_log, key=lambda r: r["iou"]) if r["iou"] < 0.6]
+        print("impressions overlapping their average below 0.6:", ", ".join(low) or "none")
 
 
 if __name__ == "__main__":

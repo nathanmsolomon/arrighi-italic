@@ -98,12 +98,21 @@ def main():
     out = ['#set page(paper: "a4", margin: (x: 16mm, y: 15mm), footer: context align(center, text(size: 8pt, fill: luma(110), counter(page).display())))',
            '#set text(font: "Libertinus Serif", size: 9pt)',
            '#let lab(t) = text(size: 6.5pt, fill: luma(90), t)',
-           '#align(center)[#text(size: 20pt)[Arrighi 1524 and Arrighi 1526] #linebreak() #text(size: 10pt)[Catalogue of the two fonts: every glyph, and what each lacks]]',
+           '#align(center)[#text(size: 20pt)[Arrighi 1524 and Arrighi 1526] #linebreak() #text(size: 10pt)[Catalogue of the fonts: every glyph, and what each lacks]]',
            '#v(4mm)',
-           '#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under it: its name or code point, the number of printed impressions it was averaged from, and its fidelity, the median overlap (IoU) of the glyph with those impressions at the size they printed (– where not measured: marks too small to measure, and sorts the OCR does not label). Ligatures and accented sorts are reached by typing their letters; alternates are marked with the feature that sets them. Nothing is set in a fallback font.]',
+           '#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under it: its name or code point, the number of printed impressions it was averaged from (not given for the Impression fonts, where each glyph is one impression), and its fidelity, the median overlap (IoU) of the glyph with those impressions at the size they printed (– where not measured: marks too small to measure, and sorts the OCR does not label). Ligatures and accented sorts are reached by typing their letters; alternates are marked with the feature that sets them. Nothing is set in a fallback font.]',
            '#v(3mm)']
     data, summary = {}, []
+    versions = []   # each face, then its Impression version (Dec 2) when the release has it
     for key, head, fn, fam, base, vic, src in FACES:
+        versions.append((key, head, fn, fam, base, vic, src, False))
+        fi = fn.replace("-Italic", "Impression-Italic")
+        if os.path.exists(os.path.join(R, "fonts", fi)):
+            versions.append((key + "i", head + " Impression", fi, fam + " Impression", base, vic,
+                             "As above, but each glyph is one real, typical impression of its sort (the one that departs "
+                             "least from the average), with its own ink spread and wear. Spacing, body and angle are the "
+                             "averaged font's.", True))
+    for key, head, fn, fam, base, vic, src, imp in versions:
         fp = os.path.join(R, "fonts", fn)
         items = inventory(fp)
         n = counts(base)
@@ -128,11 +137,12 @@ def main():
             else:
                 k = vn.get(sN)
             f = fid["glyphs"].get(g, {}).get("font")
-            rows[g] = {"text": s, "features": list(feats), "impressions": k, "fidelity": f}
+            rows[g] = {"text": s, "features": list(feats), "impressions": 1 if imp else k, "fidelity": f}
             name = ("U+" + f"{ord(s):04X}") if len(s) == 1 else esc(s)
             if feats:
                 name += " " + "+".join(feats)
-            lab = f"{name} · {k if k else '–'} · {f:.2f}" if f is not None else f"{name} · {k if k else '–'} · –"
+            fs = f"{f:.2f}" if f is not None else "–"
+            lab = f"{name} · {fs}" if imp else f"{name} · {k if k else '–'} · {fs}"
             fe = '("liga", ' + ", ".join(f'"{x}"' for x in feats) + ")" if feats else '("liga",)'
             cells.append(f'box(width: 100%)[#align(center)[#text(font: "{fam}", size: 24pt, features: {fe}, top-edge: "ascender", bottom-edge: "descender", "{lit(s)}") #linebreak() #lab[{lab}]]]')
         chars = {chr(u) for u in TTFont(fp).getBestCmap()} | {unicodedata.normalize("NFC", v[0]) for v in items.values()}
@@ -154,22 +164,22 @@ def main():
     S = ['#set page(paper: "a4", margin: (x: 18mm, y: 16mm))',
          '#set text(font: "Libertinus Serif", size: 9pt)',
          '#let lab(t) = text(size: 7.5pt, fill: luma(100), t)']
-    for key, head, fn, fam, *_ in FACES:
+    for key, head, fn, fam, *_ in versions:
         S.append(f'#text(size: 16pt)[{esc(head)}] #v(1mm) #lab[{esc(data[head]["glyphs"] and str(len(data[head]["glyphs"])))} glyphs · fidelity {data[head]["font_vs_print"]:.3f} (print against print {data[head]["print_vs_print"]:.3f})]')
         S.append("#v(3mm)")
-        for label, text, feats in LINES[key]:
+        for label, text, feats in LINES[key[:4]]:
             fe = '("liga", ' + ", ".join(f'"{x}"' for x in feats) + ")" if feats else '("liga",)'
             if label:
                 S.append(f"#v(3mm) #lab[{esc(label)}]")
             S.append(f'#block(above: 1.5mm, below: 2.5mm)[#text(font: "{fam}", size: 26pt, features: {fe}, "{lit(text)}")]')
         S.append("#v(3mm) #lab[The same text at about actual size]")
         prose, on = [], False   # the book lines: a label with a year, and the unlabelled lines after it
-        for label, text, feats in LINES[key]:
+        for label, text, feats in LINES[key[:4]]:
             if label:
                 on = any(ch.isdigit() for ch in label)
             if on and not feats:
                 prose.append(text)
-        S.append(f'#block(above: 1.5mm)[#text(font: "{fam}", size: {18.5 if key == "1524" else 22.7}pt, features: ("liga",))[' + esc(" ".join(prose)) + "]]")
+        S.append(f'#block(above: 1.5mm)[#text(font: "{fam}", size: {18.5 if key[:4] == "1524" else 22.7}pt, features: ("liga",))[' + esc(" ".join(prose)) + "]]")
         S.append("#pagebreak(weak: true)")
     open(os.path.join(sp, "specimen.typ"), "w", encoding="utf-8", newline="\n").write("\n".join(S) + "\n")
     for h, k, m in summary:
