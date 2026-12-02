@@ -89,6 +89,15 @@ open(os.path.join(R, "fonts", "COVERAGE.md"), "w", encoding="utf-8").write("\n".
 print("wrote fonts/COVERAGE.md")
 EOF
 
+echo "== fidelity + catalogue + specimen PDF"
+# Dec 2: as the other revivals: per-glyph fidelity, then catalogue.typ / specimen.typ, compiled by Typst
+# against the release fonts only (no system fonts, so nothing can fall back)
+TYPST=${TYPST:-../typst/typst.exe}
+sh scripts/fidelity_release.sh $R | grep -E "font vs|impression vs"
+$PY scripts/catalogue.py $R
+for t in catalogue specimen; do "$TYPST" compile --ignore-system-fonts --font-path $R/fonts $R/specimen/$t.typ $R/specimen/Arrighi_$t.pdf; done
+echo "wrote specimen/Arrighi_catalogue.pdf, Arrighi_specimen.pdf"
+
 echo "== scripts + lib + configs"
 for f in scripts/*.py scripts/*.sh scripts/*.json scripts/*.vbs scripts/install_word.ps1; do cp "$f" $R/scripts/; done
 rm -f $R/scripts/release_patch.py $R/scripts/eval_tri1.sh   # release_patch names this machine's paths; eval_tri1 runs on local test files only
@@ -104,7 +113,7 @@ for f in work/avg/*/spacing_overrides.json; do
 done
 
 echo "== documents"
-cp release/README.md release/LICENSE release/.gitignore $R/
+cp release/README.md release/EXTENDING.md release/MODELS.md release/LICENSE release/.gitignore $R/
 sed "s#{{REPO}}#$REPO#" release/OFL.txt > $R/OFL.txt
 sed "s#{{SHEET}}#$SHEET#" release/DOCUMENTATION.md > $R/DOCUMENTATION.md
 $PY - "$R" "$SHEET_USE" <<'EOF'

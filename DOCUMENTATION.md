@@ -81,6 +81,31 @@ each letter's averages from every book side by side. Proof overlap is about 0.33
 (Epistola), 0.31 (Sophonisba) and 0.24 (Apologi); it is pulled down by OCR misreadings in the
 re-set text, which has not been checked by hand.
 
+**Fidelity** (`scripts/fidelity.py`, run by `scripts/fidelity_release.sh`) is the measure the
+other revivals made with this pipeline publish. For each glyph it takes the median overlap
+(IoU) between the glyph, rendered at the printed size, and each of its printed impressions. It
+compares that with the overlap of the impressions with each other, measured the same way (crop
+level, aligned to the sub-pixel by phase correlation). Because the labels are the OCR's, each book
+is measured only against the impressions its averages actually used: the pages they drew on,
+minus the impressions they rejected. A crop outside 0.6 to 1.6 times the glyph's size in either
+direction (a fragment, or two letters) is left out. The scale is the base book's line pitch,
+with other books scaled by their median x-height.
+
+| Font | Measured on | Font vs print | Print vs print | Glyphs measured (of those in the catalogue) |
+|---|---|---|---|---|
+| Arrighi 1524 | *Coryciana* (Seville), *Epistola* and *Sophonisba* (Getty; Vicenza forms with ss03) | **0.787** | 0.735 | 83 of 94 |
+| Arrighi 1526 | *Apologi* (BNC Firenze) | **0.788** | 0.728 | 49 of 53 |
+| Arrighi 1526 | *Specchio di Esopo* (Google scan), on its own | 0.749 | 0.813 | 44 |
+
+Punctuation, the apostrophe and the double hyphen are too small to measure this way. The swash C,
+the flicked e and Z have no OCR labels to measure them against.
+
+The *Specchio* is the one source where the font is further from the print than the impressions
+are from each other. Its scan has about half the *Apologi*'s resolution (x-height 35 px against
+62), and its impressions are heavier and blurrier, which makes them agree with each other more.
+It was pooled into Arrighi 1526 at a lower weight than the *Apologi*. Every glyph's numbers are
+in the catalogue (`specimen/Arrighi_catalogue.pdf`, `specimen/catalogue.json`).
+
 ## 7. What is missing
 
 See [fonts/COVERAGE.md](fonts/COVERAGE.md) for each font's characters. Not in either font: arabic
@@ -90,10 +115,8 @@ sorts were left out. Trissino's capitals Σ Ʒ Є appear only on the 1529 specim
 
 ## 8. Rebuilding
 
-The pipeline needs Python 3 with numpy, opencv-python, fonttools, uharfbuzz, potrace (pypotrace) and
-Pillow; Kraken for the OCR, with the line model and the ligature OCR models named by environment
-variables (`KRAKEN`, `KRAKEN_SEG_MODEL`, `LIGOCR_V5`, `LIGOCR_V6`, `LIGOCR_TRI1`); the
-scans in `source/books/<id>/` (`scripts/fetch_books.py`). The dated `scripts/*.sh` files are the
-jobs as they were run, in order; `scripts/typelib.json` holds the shared library settings they ran
-with. Run Python as `python -I -X utf8` and set `ARRIGHI_SEG=seg_tri1` (Arrighi 1524) or
-`seg_1526` (Arrighi 1526).
+See [EXTENDING.md](EXTENDING.md) for the setup, the jobs in the order they were run, how to
+rebuild the fonts from the averages, and how to add a book or fill a missing letter.
+`scripts/typelib.json` holds the shared library settings the jobs ran with. The three ligature
+OCR models are attached to the v0.900 release (see [MODELS.md](MODELS.md)), so every stage can be
+rerun from the public scans.

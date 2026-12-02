@@ -1,0 +1,953 @@
+{
+ "Arrighi 1524": {
+  "font_vs_print": 0.787,
+  "print_vs_print": 0.735,
+  "glyphs": {
+   "A": {
+    "text": "A",
+    "features": [],
+    "impressions": 70,
+    "fidelity": 0.835
+   },
+   "B": {
+    "text": "B",
+    "features": [],
+    "impressions": 50,
+    "fidelity": 0.817
+   },
+   "C": {
+    "text": "C",
+    "features": [],
+    "impressions": 77,
+    "fidelity": 0.689
+   },
+   "C.swash": {
+    "text": "C",
+    "features": [
+     "ss02"
+    ],
+    "impressions": 77,
+    "fidelity": null
+   },
+   "D": {
+    "text": "D",
+    "features": [],
+    "impressions": 73,
+    "fidelity": 0.836
+   },
+   "E": {
+    "text": "E",
+    "features": [],
+    "impressions": 72,
+    "fidelity": 0.774
+   },
+   "F": {
+    "text": "F",
+    "features": [],
+    "impressions": 77,
+    "fidelity": 0.838
+   },
+   "G": {
+    "text": "G",
+    "features": [],
+    "impressions": 24,
+    "fidelity": 0.817
+   },
+   "G.vic": {
+    "text": "G",
+    "features": [
+     "ss03"
+    ],
+    "impressions": 93,
+    "fidelity": 0.809
+   },
+   "H": {
+    "text": "H",
+    "features": [],
+    "impressions": 73,
+    "fidelity": 0.819
+   },
+   "I": {
+    "text": "I",
+    "features": [],
+    "impressions": 80,
+    "fidelity": 0.787
+   },
+   "J": {
+    "text": "J",
+    "features": [],
+    "impressions": 36,
+    "fidelity": 0.782
+   },
+   "K": {
+    "text": "K",
+    "features": [],
+    "impressions": 3,
+    "fidelity": 0.831
+   },
+   "L": {
+    "text": "L",
+    "features": [],
+    "impressions": 68,
+    "fidelity": 0.689
+   },
+   "M": {
+    "text": "M",
+    "features": [],
+    "impressions": 71,
+    "fidelity": 0.788
+   },
+   "N": {
+    "text": "N",
+    "features": [],
+    "impressions": 71,
+    "fidelity": 0.826
+   },
+   "O": {
+    "text": "O",
+    "features": [],
+    "impressions": 72,
+    "fidelity": 0.855
+   },
+   "P": {
+    "text": "P",
+    "features": [],
+    "impressions": 77,
+    "fidelity": 0.754
+   },
+   "Q": {
+    "text": "Q",
+    "features": [],
+    "impressions": 1,
+    "fidelity": 0.886
+   },
+   "R": {
+    "text": "R",
+    "features": [],
+    "impressions": 68,
+    "fidelity": 0.837
+   },
+   "S": {
+    "text": "S",
+    "features": [],
+    "impressions": 67,
+    "fidelity": 0.792
+   },
+   "T": {
+    "text": "T",
+    "features": [],
+    "impressions": 73,
+    "fidelity": 0.831
+   },
+   "uni01B1": {
+    "text": "U",
+    "features": [],
+    "impressions": 1,
+    "fidelity": 0.834
+   },
+   "V": {
+    "text": "V",
+    "features": [],
+    "impressions": 67,
+    "fidelity": 0.821
+   },
+   "X": {
+    "text": "X",
+    "features": [],
+    "impressions": 4,
+    "fidelity": 0.568
+   },
+   "Y": {
+    "text": "Y",
+    "features": [],
+    "impressions": 31,
+    "fidelity": 0.788
+   },
+   "Z": {
+    "text": "Z",
+    "features": [],
+    "impressions": 17,
+    "fidelity": null
+   },
+   "a": {
+    "text": "a",
+    "features": [],
+    "impressions": 79,
+    "fidelity": 0.821
+   },
+   "agrave": {
+    "text": "à",
+    "features": [],
+    "impressions": 184,
+    "fidelity": 0.635
+   },
+   "b": {
+    "text": "b",
+    "features": [],
+    "impressions": 80,
+    "fidelity": 0.773
+   },
+   "c": {
+    "text": "c",
+    "features": [],
+    "impressions": 71,
+    "fidelity": 0.84
+   },
+   "ccedilla": {
+    "text": "ç",
+    "features": [],
+    "impressions": 98,
+    "fidelity": 0.805
+   },
+   "c_t": {
+    "text": "ct",
+    "features": [],
+    "impressions": 84,
+    "fidelity": 0.779
+   },
+   "d": {
+    "text": "d",
+    "features": [],
+    "impressions": 79,
+    "fidelity": 0.779
+   },
+   "e": {
+    "text": "e",
+    "features": [],
+    "impressions": 75,
+    "fidelity": 0.836
+   },
+   "e.flick": {
+    "text": "e",
+    "features": [
+     "ss01"
+    ],
+    "impressions": 75,
+    "fidelity": null
+   },
+   "egrave": {
+    "text": "è",
+    "features": [],
+    "impressions": 1,
+    "fidelity": 0.45
+   },
+   "f": {
+    "text": "f",
+    "features": [],
+    "impressions": 76,
+    "fidelity": 0.742
+   },
+   "g": {
+    "text": "g",
+    "features": [],
+    "impressions": 69,
+    "fidelity": 0.763
+   },
+   "g_g": {
+    "text": "gg",
+    "features": [],
+    "impressions": 56,
+    "fidelity": 0.777
+   },
+   "h": {
+    "text": "h",
+    "features": [],
+    "impressions": 74,
+    "fidelity": 0.747
+   },
+   "i": {
+    "text": "i",
+    "features": [],
+    "impressions": 73,
+    "fidelity": 0.796
+   },
+   "igrave": {
+    "text": "ì",
+    "features": [],
+    "impressions": 19,
+    "fidelity": 0.706
+   },
+   "j": {
+    "text": "j",
+    "features": [],
+    "impressions": 4,
+    "fidelity": 0.653
+   },
+   "k": {
+    "text": "k",
+    "features": [],
+    "impressions": 89,
+    "fidelity": 0.824
+   },
+   "k_i": {
+    "text": "ki",
+    "features": [],
+    "impressions": 90,
+    "fidelity": 0.662
+   },
+   "l": {
+    "text": "l",
+    "features": [],
+    "impressions": 80,
+    "fidelity": 0.715
+   },
+   "m": {
+    "text": "m",
+    "features": [],
+    "impressions": 73,
+    "fidelity": 0.843
+   },
+   "n": {
+    "text": "n",
+    "features": [],
+    "impressions": 78,
+    "fidelity": 0.834
+   },
+   "o": {
+    "text": "o",
+    "features": [],
+    "impressions": 75,
+    "fidelity": 0.875
+   },
+   "ograve": {
+    "text": "ò",
+    "features": [],
+    "impressions": 194,
+    "fidelity": 0.574
+   },
+   "p": {
+    "text": "p",
+    "features": [],
+    "impressions": 76,
+    "fidelity": 0.805
+   },
+   "p.vic": {
+    "text": "p",
+    "features": [
+     "ss03"
+    ],
+    "impressions": 980,
+    "fidelity": 0.698
+   },
+   "q": {
+    "text": "q",
+    "features": [],
+    "impressions": 81,
+    "fidelity": 0.777
+   },
+   "q.vic": {
+    "text": "q",
+    "features": [
+     "ss03"
+    ],
+    "impressions": 1073,
+    "fidelity": 0.758
+   },
+   "q_uniA76B": {
+    "text": "qꝫ",
+    "features": [],
+    "impressions": 194,
+    "fidelity": 0.803
+   },
+   "r": {
+    "text": "r",
+    "features": [],
+    "impressions": 80,
+    "fidelity": 0.841
+   },
+   "s": {
+    "text": "s",
+    "features": [],
+    "impressions": 78,
+    "fidelity": 0.834
+   },
+   "t": {
+    "text": "t",
+    "features": [],
+    "impressions": 74,
+    "fidelity": 0.733
+   },
+   "t_t": {
+    "text": "tt",
+    "features": [],
+    "impressions": 53,
+    "fidelity": 0.757
+   },
+   "u": {
+    "text": "u",
+    "features": [],
+    "impressions": 67,
+    "fidelity": 0.812
+   },
+   "ugrave": {
+    "text": "ù",
+    "features": [],
+    "impressions": 2,
+    "fidelity": 0.811
+   },
+   "v": {
+    "text": "v",
+    "features": [],
+    "impressions": 75,
+    "fidelity": 0.822
+   },
+   "v.vic": {
+    "text": "v",
+    "features": [
+     "ss03"
+    ],
+    "impressions": 91,
+    "fidelity": 0.778
+   },
+   "x": {
+    "text": "x",
+    "features": [],
+    "impressions": 78,
+    "fidelity": 0.781
+   },
+   "y": {
+    "text": "y",
+    "features": [],
+    "impressions": 25,
+    "fidelity": 0.81
+   },
+   "z": {
+    "text": "z",
+    "features": [],
+    "impressions": 96,
+    "fidelity": 0.792
+   },
+   "ae": {
+    "text": "æ",
+    "features": [],
+    "impressions": 78,
+    "fidelity": 0.726
+   },
+   "oe": {
+    "text": "œ",
+    "features": [],
+    "impressions": 36,
+    "fidelity": 0.821
+   },
+   "longs": {
+    "text": "ſ",
+    "features": [],
+    "impressions": 81,
+    "fidelity": 0.535
+   },
+   "longs_i": {
+    "text": "ſi",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.6
+   },
+   "longs_longs": {
+    "text": "ſſ",
+    "features": [],
+    "impressions": 86,
+    "fidelity": 0.793
+   },
+   "longs_longs_i": {
+    "text": "ſſi",
+    "features": [],
+    "impressions": 47,
+    "fidelity": 0.702
+   },
+   "epsilon": {
+    "text": "ε",
+    "features": [],
+    "impressions": 6,
+    "fidelity": 0.696
+   },
+   "uni1F72": {
+    "text": "ὲ",
+    "features": [],
+    "impressions": 282,
+    "fidelity": 0.659
+   },
+   "Omega": {
+    "text": "Ω",
+    "features": [],
+    "impressions": 60,
+    "fidelity": 0.816
+   },
+   "omega": {
+    "text": "ω",
+    "features": [],
+    "impressions": 1260,
+    "fidelity": 0.747
+   },
+   "uniA759": {
+    "text": "ꝙ",
+    "features": [],
+    "impressions": 36,
+    "fidelity": 0.79
+   },
+   "uniA759_tildecomb": {
+    "text": "ꝙ̃",
+    "features": [],
+    "impressions": 36,
+    "fidelity": 0.828
+   },
+   "f_f": {
+    "text": "ﬀ",
+    "features": [],
+    "impressions": 21,
+    "fidelity": 0.675
+   },
+   "f_i": {
+    "text": "ﬁ",
+    "features": [],
+    "impressions": 79,
+    "fidelity": 0.652
+   },
+   "longs_t": {
+    "text": "ﬅ",
+    "features": [],
+    "impressions": 83,
+    "fidelity": 0.78
+   },
+   "longs_t.vic": {
+    "text": "ﬅ",
+    "features": [
+     "ss03"
+    ],
+    "impressions": 89,
+    "fidelity": 0.798
+   },
+   "ampersand": {
+    "text": "&",
+    "features": [],
+    "impressions": 3,
+    "fidelity": 0.823
+   },
+   "quoteright": {
+    "text": "'",
+    "features": [],
+    "impressions": 64,
+    "fidelity": null
+   },
+   "parenleft": {
+    "text": "(",
+    "features": [],
+    "impressions": 74,
+    "fidelity": 0.824
+   },
+   "parenright": {
+    "text": ")",
+    "features": [],
+    "impressions": 44,
+    "fidelity": 0.813
+   },
+   "comma": {
+    "text": ",",
+    "features": [],
+    "impressions": 72,
+    "fidelity": null
+   },
+   "hyphen": {
+    "text": "-",
+    "features": [],
+    "impressions": 145,
+    "fidelity": null
+   },
+   "period": {
+    "text": ".",
+    "features": [],
+    "impressions": 41,
+    "fidelity": null
+   },
+   "colon": {
+    "text": ":",
+    "features": [],
+    "impressions": 115,
+    "fidelity": null
+   },
+   "semicolon": {
+    "text": ";",
+    "features": [],
+    "impressions": 90,
+    "fidelity": null
+   },
+   "uni2E17": {
+    "text": "=",
+    "features": [],
+    "impressions": 14,
+    "fidelity": null
+   },
+   "question": {
+    "text": "?",
+    "features": [],
+    "impressions": 52,
+    "fidelity": null
+   }
+  },
+  "missing": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "!"
+  ]
+ },
+ "Arrighi 1526": {
+  "font_vs_print": 0.788,
+  "print_vs_print": 0.728,
+  "glyphs": {
+   "A": {
+    "text": "A",
+    "features": [],
+    "impressions": 61,
+    "fidelity": 0.834
+   },
+   "B": {
+    "text": "B",
+    "features": [],
+    "impressions": 19,
+    "fidelity": 0.804
+   },
+   "C": {
+    "text": "C",
+    "features": [],
+    "impressions": 58,
+    "fidelity": 0.785
+   },
+   "D": {
+    "text": "D",
+    "features": [],
+    "impressions": 62,
+    "fidelity": 0.844
+   },
+   "E": {
+    "text": "E",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.817
+   },
+   "F": {
+    "text": "F",
+    "features": [],
+    "impressions": 18,
+    "fidelity": 0.772
+   },
+   "G": {
+    "text": "G",
+    "features": [],
+    "impressions": 26,
+    "fidelity": 0.846
+   },
+   "H": {
+    "text": "H",
+    "features": [],
+    "impressions": 66,
+    "fidelity": 0.829
+   },
+   "I": {
+    "text": "I",
+    "features": [],
+    "impressions": 63,
+    "fidelity": 0.823
+   },
+   "L": {
+    "text": "L",
+    "features": [],
+    "impressions": 66,
+    "fidelity": 0.818
+   },
+   "M": {
+    "text": "M",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.804
+   },
+   "N": {
+    "text": "N",
+    "features": [],
+    "impressions": 70,
+    "fidelity": 0.79
+   },
+   "O": {
+    "text": "O",
+    "features": [],
+    "impressions": 64,
+    "fidelity": 0.847
+   },
+   "P": {
+    "text": "P",
+    "features": [],
+    "impressions": 105,
+    "fidelity": 0.82
+   },
+   "R": {
+    "text": "R",
+    "features": [],
+    "impressions": 62,
+    "fidelity": 0.779
+   },
+   "S": {
+    "text": "S",
+    "features": [],
+    "impressions": 63,
+    "fidelity": 0.776
+   },
+   "T": {
+    "text": "T",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.783
+   },
+   "V": {
+    "text": "V",
+    "features": [],
+    "impressions": 62,
+    "fidelity": 0.842
+   },
+   "a": {
+    "text": "a",
+    "features": [],
+    "impressions": 56,
+    "fidelity": 0.841
+   },
+   "b": {
+    "text": "b",
+    "features": [],
+    "impressions": 60,
+    "fidelity": 0.81
+   },
+   "c": {
+    "text": "c",
+    "features": [],
+    "impressions": 66,
+    "fidelity": 0.751
+   },
+   "c_t": {
+    "text": "ct",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.724
+   },
+   "d": {
+    "text": "d",
+    "features": [],
+    "impressions": 62,
+    "fidelity": 0.83
+   },
+   "e": {
+    "text": "e",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.762
+   },
+   "f": {
+    "text": "f",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.763
+   },
+   "g": {
+    "text": "g",
+    "features": [],
+    "impressions": 44,
+    "fidelity": 0.749
+   },
+   "h": {
+    "text": "h",
+    "features": [],
+    "impressions": 58,
+    "fidelity": 0.782
+   },
+   "i": {
+    "text": "i",
+    "features": [],
+    "impressions": 59,
+    "fidelity": 0.743
+   },
+   "l": {
+    "text": "l",
+    "features": [],
+    "impressions": 57,
+    "fidelity": 0.775
+   },
+   "m": {
+    "text": "m",
+    "features": [],
+    "impressions": 65,
+    "fidelity": 0.626
+   },
+   "n": {
+    "text": "n",
+    "features": [],
+    "impressions": 58,
+    "fidelity": 0.818
+   },
+   "o": {
+    "text": "o",
+    "features": [],
+    "impressions": 62,
+    "fidelity": 0.863
+   },
+   "p": {
+    "text": "p",
+    "features": [],
+    "impressions": 59,
+    "fidelity": 0.732
+   },
+   "q": {
+    "text": "q",
+    "features": [],
+    "impressions": 60,
+    "fidelity": 0.806
+   },
+   "r": {
+    "text": "r",
+    "features": [],
+    "impressions": 224,
+    "fidelity": 0.773
+   },
+   "s": {
+    "text": "s",
+    "features": [],
+    "impressions": 67,
+    "fidelity": 0.781
+   },
+   "t": {
+    "text": "t",
+    "features": [],
+    "impressions": 60,
+    "fidelity": 0.847
+   },
+   "u": {
+    "text": "u",
+    "features": [],
+    "impressions": 226,
+    "fidelity": 0.743
+   },
+   "v": {
+    "text": "v",
+    "features": [],
+    "impressions": 5,
+    "fidelity": 0.603
+   },
+   "x": {
+    "text": "x",
+    "features": [],
+    "impressions": 58,
+    "fidelity": 0.763
+   },
+   "y": {
+    "text": "y",
+    "features": [],
+    "impressions": 50,
+    "fidelity": 0.801
+   },
+   "ae": {
+    "text": "æ",
+    "features": [],
+    "impressions": 59,
+    "fidelity": 0.763
+   },
+   "oe": {
+    "text": "œ",
+    "features": [],
+    "impressions": 11,
+    "fidelity": 0.821
+   },
+   "longs": {
+    "text": "ſ",
+    "features": [],
+    "impressions": 63,
+    "fidelity": 0.685
+   },
+   "longs_i": {
+    "text": "ſi",
+    "features": [],
+    "impressions": 75,
+    "fidelity": 0.653
+   },
+   "f_f": {
+    "text": "ﬀ",
+    "features": [],
+    "impressions": 13,
+    "fidelity": 0.644
+   },
+   "f_i": {
+    "text": "ﬁ",
+    "features": [],
+    "impressions": 43,
+    "fidelity": 0.738
+   },
+   "longs_t": {
+    "text": "ﬅ",
+    "features": [],
+    "impressions": 67,
+    "fidelity": 0.773
+   },
+   "parenright": {
+    "text": ")",
+    "features": [],
+    "impressions": 10,
+    "fidelity": 0.827
+   },
+   "comma": {
+    "text": ",",
+    "features": [],
+    "impressions": 59,
+    "fidelity": null
+   },
+   "hyphen": {
+    "text": "-",
+    "features": [],
+    "impressions": 27,
+    "fidelity": null
+   },
+   "period": {
+    "text": ".",
+    "features": [],
+    "impressions": 121,
+    "fidelity": null
+   },
+   "question": {
+    "text": "?",
+    "features": [],
+    "impressions": 4,
+    "fidelity": null
+   }
+  },
+  "missing": [
+   "Q",
+   "X",
+   "Y",
+   "Z",
+   "j",
+   "k",
+   "z",
+   "à",
+   "è",
+   "ì",
+   "ò",
+   "ù",
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   ";",
+   ":",
+   "!",
+   "(",
+   "&",
+   "’"
+  ]
+ }
+}

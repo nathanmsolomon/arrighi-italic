@@ -1,12 +1,12 @@
 # Arrighi 1524 and Arrighi 1526
 
-Digital reconstructions of the two italic types of Ludovico degli Arrighi, the papal scribe
-who turned printer in Rome in the 1520s, built from impressions of the real type rather than
-redrawn:
+Digital reconstructions of the two italic types of **Ludovico degli Arrighi**, the papal scribe
+who turned printer in Rome in the 1520s. The fonts are built from impressions of the real type
+on his pages, not redrawn.
 
-- **Arrighi 1524**: his first italic, as printed in the *Coryciana* (Rome, 1524), with the
-  forms it took when Gian Giorgio Trissino printed with it in Vicenza (1529) and the extra
-  letters Trissino had cut for his spelling reform (ε ω Ω ç and others).
+- **Arrighi 1524**: his first italic, as printed in the *Coryciana* (Rome, 1524). It also has
+  the forms the type took when Gian Giorgio Trissino printed with it in Vicenza (1529), and the
+  extra letters Trissino had cut for his spelling reform (ε ω Ω ç and others).
 - **Arrighi 1526**: his later, larger italic, from Pandolfo Collenuccio's *Apologi* and
   *Specchio di Esopo* (1526).
 
@@ -14,43 +14,50 @@ redrawn:
 
 ![Arrighi 1526 specimen](specimen/Arrighi1526_specimen.png)
 
-**Version 0.900: a preview.** The letters are complete enough to set text in the languages
-the books used (Latin and Italian); the gaps are listed below and in
-[fonts/COVERAGE.md](fonts/COVERAGE.md).
+**Version 0.900: a preview.** There are enough letters to set text in the languages the books
+used (Latin and Italian). The gaps are listed below.
 
-## How they were made
+## The fonts
 
-Every glyph is the **registered average of many printed impressions of that sort**: the pages
-were read with an OCR model trained on Arrighi's letters, each letter was cut from the scan,
-the impressions of each sort were aligned and averaged, and the average was traced. Spacing
-is solved from how the letters actually stood next to each other on the page. The method is
-the one used for [Caslon 1734](https://github.com/nathanmsolomon/caslon-1734); the details,
-and every decision taken along the way, are in [DOCUMENTATION.md](DOCUMENTATION.md).
+| Family | Base book | Body (line pitch) | Glyphs | Fidelity: font vs print (print vs print) |
+|---|---|---|---|---|
+| Arrighi 1524 | *Coryciana*, Rome 1524 (Seville copy); Trissino's *Epistola* and *Sophonisba*, Vicenza 1529 (Getty copies) | ~18.5 pt | 99 | **0.787** (0.735) |
+| Arrighi 1526 | Collenuccio, *Apologi*, Rome 1526 (BNC Firenze copy) | ~22.7 pt | 55 | **0.788** (0.728) |
 
-## Faithful, not completed
+Every glyph is the shape of the type itself, estimated by registering and averaging every
+usable impression of that sort. Most letters of Arrighi 1524 are averaged from 70 to 85
+impressions in the *Coryciana*. Trissino's ε and ω are averaged from more than 1,000 each.
+
+Fidelity is the median overlap (IoU) between each letter of the font and its printed
+impressions. In both fonts it beats the overlap of the impressions with each other. The pages
+were read by OCR, not transcribed by hand. See DOCUMENTATION.md for how that affects the
+measurement and for the one source where the font scores lower.
+
+There is no "Impression" version (one real, typical impression of each sort) as there is for the
+other revivals listed under Credits. It may follow.
+
+## Partial fonts, on purpose
 
 Nothing is invented. A sort that never printed, or that printed too rarely or too badly to
 average, is **missing**: it is not drawn, composed from other letters, or mirrored. The
-italic capitals of this period are upright roman-style capitals, as printed. Arabic figures
-are missing from both fonts (the books print too few of them).
+catalogue ([specimen/Arrighi_catalogue.pdf](specimen/Arrighi_catalogue.pdf)) shows every glyph,
+the number of impressions it was averaged from, its fidelity, and what each font lacks.
+[fonts/COVERAGE.md](fonts/COVERAGE.md) lists the characters as text.
 
-## Installing
-
-Download the fonts from the **[Releases](https://github.com/nathanmsolomon/arrighi-italic/releases)**
-page: one zip of TrueType fonts, one of OpenType, each with installation notes.
-
-Install **one** of the two sets, not both: they share font names, and with both installed an
-application may pick either.
-
-- **Microsoft Word and Office: use the TrueType set** (`fonts/ttf/` here). Word lays out text in
-  OpenType fonts with PostScript (CFF) outlines in another font.
-- **Everything else** (InDesign, Affinity, LibreOffice, macOS, the web): the OpenType set
-  (`fonts/*.otf`), the reference versions.
+- **Neither font has figures or !.** The books print too few of them, or none.
+- **Arrighi 1524** lacks nothing else a Latin or Italian text of the time calls for. The italic capitals of this period are
+  upright roman-style capitals, as printed. Its weakest glyphs are è (a single impression,
+  0.45), ò, à and Trissino's ὲ (0.57 to 0.66), ſ and ſi (0.54 and 0.60: long, thin strokes),
+  Q (one impression) and X (four impressions, 0.57).
+- **Arrighi 1526** also lacks Q X Y Z j k z, the accented vowels, ; : ( & and ’. Its weakest
+  glyphs are v, m and ff (0.60 to 0.64).
 
 ## Using the fonts
 
-The fonts set the long s (ſ) and Arrighi's ligature sorts through the standard ligatures
-feature, which is on by default.
+- The body is the measured line pitch, set solid. Set Arrighi 1524 at about **18.5 pt** and
+  Arrighi 1526 at about **22.7 pt** to match the books at actual size.
+- The long s (ſ, U+017F) and Arrighi's ligature sorts come from typing their letters (standard
+  ligatures, on by default). In Microsoft Word, Font > Advanced > Ligatures: All.
 
 Arrighi 1524 also has:
 
@@ -62,20 +69,64 @@ Arrighi 1524 also has:
 | `q` + U+A76B | the *-que* sort q; |
 | U+A759, U+A759 U+0303 | q with a stroke (*quod*), with a tilde above |
 | ε ω Ω ç z j k, ki, ’, ⸗, Ʊ | Trissino's letters, apostrophe, double hyphen and capital U |
-| à ò ì è ù and Trissino's ὲ (U+1F72) | the accented vowels, each a whole sort |
+| à ò ì è ù and Trissino's ὲ (U+1F72) | the accented vowels, each a whole sort |
 
 In Word, stylistic sets are bit flags: `Font.StylisticSet = 1` is ss01, 2 is ss02, 4 is ss03.
 Word sends private-use code points to another font, so use the stylistic sets rather than
 U+E012/U+E013.
 
-## Sources
+## Installing
 
-The scans are not included. [SOURCES.md](SOURCES.md) lists every book and copy used, and
-`scripts/fetch_books.py` downloads the ones that are freely downloadable (Internet Archive,
-Bayerische Staatsbibliothek). The fonts are averages of the printed letters, not copies of
-any image.
+Download the fonts from the **[Releases](https://github.com/nathanmsolomon/arrighi-italic/releases)**
+page: one zip of TrueType fonts, one of OpenType, each with installation notes. Install **one**
+of the two sets, not both: they share font names, and with both installed an application may
+pick either.
+
+- **Microsoft Word and Office: use the TrueType set** (`fonts/ttf/`). Word on Windows does not
+  lay out OpenType fonts with CFF outlines correctly.
+- **Everything else (InDesign, Affinity, LibreOffice, macOS, the web): the OpenType set**
+  (`fonts/*.otf`). These are the reference versions.
+
+## Repository
+
+- `fonts/`: the two OpenType (CFF) fonts; `fonts/ttf/`: the same with TrueType outlines;
+  `fonts/COVERAGE.md`: every character in each font.
+- `specimen/`: a specimen and the catalogue (PDF, with their Typst sources), the per-glyph
+  numbers in `catalogue.json`, and the specimen images above.
+- `DOCUMENTATION.md`: the type, reading the pages, averaging, outlines, spacing, checks, and
+  what is missing.
+- `EXTENDING.md`: how to rebuild the fonts, measure them, add a book or fill a missing letter.
+- `SOURCES.md`: every book and copy used.
+- `scripts/`, `lib/`: the complete pipeline (Python). `lib/` holds the averaging, spacing and
+  outline code shared with the other revivals. `work/` holds the hand-set spacing overrides and
+  the Vicenza letter sources.
+- `MODELS.md`: the three OCR models the pages were read with, attached to the release (CC BY 4.0).
+- The scans are not redistributed: `scripts/fetch_books.py` downloads the freely available ones.
+
+## Why "Arrighi 1524" and "Arrighi 1526"
+
+The fonts are named after the printer and the year of each type's first book. Arrighi's italics
+have been revived before, most famously as Frederic Warde's *Arrighi* (the italic companion of
+Bruce Rogers's *Centaur*) and Monotype's *Blado*. These fonts are unrelated to any of them:
+they are averages of the printed letters, not redrawings.
+
+## Changes
+
+- **0.900** (December 2026): first public version, a preview.
+
+## Credits
+
+Scans: **Universidad de Sevilla** and the **Getty Research Institute**, via the **Internet
+Archive**; **Biblioteca Nazionale Centrale di Firenze**; the **Bayerische Staatsbibliothek**;
+and the other libraries listed in [SOURCES.md](SOURCES.md). The scans themselves are not
+included here.
+
+Made with the same pipeline as [Caslon 1734](https://github.com/nathanmsolomon/caslon-1734),
+[Colines Gros-romain](https://github.com/nathanmsolomon/colines-1531),
+[Christoffel 1768](https://github.com/nathanmsolomon/christoffel-1768) and
+[Kis 1691](https://github.com/nathanmsolomon/kis-1691).
 
 ## Licence
 
-Fonts: SIL Open Font License 1.1 with Reserved Font Names "Arrighi 1524" and "Arrighi 1526"
-([OFL.txt](OFL.txt)). Everything else: MIT ([LICENSE](LICENSE)).
+Fonts: [SIL Open Font License 1.1](OFL.txt), Reserved Font Names "Arrighi 1524" and "Arrighi 1526".
+Code and documentation: [MIT](LICENSE).
