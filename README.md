@@ -14,7 +14,7 @@ on his pages, not redrawn.
 
 ![Arrighi 1526 specimen](specimen/Arrighi1526_specimen.png)
 
-**Version 0.910: a preview.** There are enough letters to set text in the languages the books
+**Version 0.920: a preview.** There are enough letters to set text in the languages the books
 used (Latin and Italian). The gaps are listed below.
 
 ## The fonts
@@ -119,6 +119,9 @@ they are averages of the printed letters, not redrawings.
 
 ## Changes
 
+- **0.920** (December 2026): no more ink wedges where two strokes nearly meet. The tracing step that restores faint
+  hairlines used to fill the narrow gap between close strokes, capping a stroke with a small
+  diamond or joining two strokes. A dozen letters in the two fonts lose such a wedge; nothing else changes.
 - **0.910** (December 2026): the Impression versions of both fonts. The averaged fonts are unchanged.
 - **0.900** (December 2026): first public version, a preview.
 

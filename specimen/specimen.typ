@@ -47,7 +47,7 @@
 #v(3mm) #lab[The same text at about actual size]
 #block(above: 1.5mm)[#text(font: "Arrighi 1524 Impression", size: 18.5pt, features: ("liga",))[p q v G ſt Veſtro, atqꝫ hoſtium adepta, inqꝫ feretry Templo appenſa Iouis, heic melior locus]]
 #pagebreak(weak: true)
-#text(size: 16pt)[Arrighi 1526] #v(1mm) #lab[53 glyphs · fidelity 0.788 (print against print 0.728)]
+#text(size: 16pt)[Arrighi 1526] #v(1mm) #lab[53 glyphs · fidelity 0.791 (print against print 0.728)]
 #v(3mm)
 #v(3mm) #lab[Lowercase]
 #block(above: 1.5mm, below: 2.5mm)[#text(font: "Arrighi 1526", size: 26pt, features: ("liga",), "abcdefghilmnopqrstuvxy ſ")]

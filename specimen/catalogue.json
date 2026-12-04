@@ -95,7 +95,7 @@
     "text": "M",
     "features": [],
     "impressions": 71,
-    "fidelity": 0.788
+    "fidelity": 0.784
    },
    "N": {
     "text": "N",
@@ -113,7 +113,7 @@
     "text": "P",
     "features": [],
     "impressions": 77,
-    "fidelity": 0.754
+    "fidelity": 0.773
    },
    "Q": {
     "text": "Q",
@@ -155,7 +155,7 @@
     "text": "X",
     "features": [],
     "impressions": 4,
-    "fidelity": 0.568
+    "fidelity": 0.552
    },
    "Y": {
     "text": "Y",
@@ -173,7 +173,7 @@
     "text": "a",
     "features": [],
     "impressions": 79,
-    "fidelity": 0.821
+    "fidelity": 0.825
    },
    "agrave": {
     "text": "à",
@@ -241,7 +241,7 @@
     "text": "g",
     "features": [],
     "impressions": 69,
-    "fidelity": 0.763
+    "fidelity": 0.754
    },
    "g_g": {
     "text": "gg",
@@ -347,7 +347,7 @@
     "text": "qꝫ",
     "features": [],
     "impressions": 194,
-    "fidelity": 0.803
+    "fidelity": 0.82
    },
    "r": {
     "text": "r",
@@ -377,7 +377,7 @@
     "text": "u",
     "features": [],
     "impressions": 67,
-    "fidelity": 0.812
+    "fidelity": 0.824
    },
    "ugrave": {
     "text": "ù",
@@ -481,13 +481,13 @@
     "text": "ꝙ",
     "features": [],
     "impressions": 36,
-    "fidelity": 0.79
+    "fidelity": 0.791
    },
    "uniA759_tildecomb": {
     "text": "ꝙ̃",
     "features": [],
     "impressions": 36,
-    "fidelity": 0.828
+    "fidelity": 0.829
    },
    "f_f": {
     "text": "ﬀ",
@@ -1194,7 +1194,7 @@
   ]
  },
  "Arrighi 1526": {
-  "font_vs_print": 0.788,
+  "font_vs_print": 0.791,
   "print_vs_print": 0.728,
   "glyphs": {
    "A": {
@@ -1315,7 +1315,7 @@
     "text": "b",
     "features": [],
     "impressions": 60,
-    "fidelity": 0.81
+    "fidelity": 0.824
    },
    "c": {
     "text": "c",
@@ -1339,7 +1339,7 @@
     "text": "e",
     "features": [],
     "impressions": 65,
-    "fidelity": 0.762
+    "fidelity": 0.807
    },
    "f": {
     "text": "f",
@@ -1375,7 +1375,7 @@
     "text": "m",
     "features": [],
     "impressions": 65,
-    "fidelity": 0.626
+    "fidelity": 0.632
    },
    "n": {
     "text": "n",
@@ -1405,7 +1405,7 @@
     "text": "r",
     "features": [],
     "impressions": 224,
-    "fidelity": 0.773
+    "fidelity": 0.793
    },
    "s": {
     "text": "s",
@@ -1423,13 +1423,13 @@
     "text": "u",
     "features": [],
     "impressions": 226,
-    "fidelity": 0.743
+    "fidelity": 0.772
    },
    "v": {
     "text": "v",
     "features": [],
     "impressions": 5,
-    "fidelity": 0.603
+    "fidelity": 0.575
    },
    "x": {
     "text": "x",
@@ -1453,7 +1453,7 @@
     "text": "œ",
     "features": [],
     "impressions": 11,
-    "fidelity": 0.821
+    "fidelity": 0.835
    },
    "longs": {
     "text": "ſ",
