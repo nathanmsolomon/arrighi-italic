@@ -347,6 +347,45 @@ def draw(path, pen):
         pen.closePath()
 
 
+_CAP_TOP = {}
+
+
+def _cap_top(avg, ch):
+    """Rows from the baseline up to the top of this source's capitals (or small capitals): median over the averages."""
+    sc = ch.endswith(".sc")
+    if (avg, sc) not in _CAP_TOP:
+        g = json.load(open(os.path.join(avg, "glyphs.json"), encoding="utf-8")); tops = []
+        for gid, v in g["glyphs"].items():
+            c = v["ch"]
+            if (c.endswith(".sc") if sc else len(c) == 1 and c.isupper()) and c[0] not in "JQ":
+                a = cv2.imread(os.path.join(avg, f"avg_{gid}.png"), -1)
+                rows = np.where((a > 0.5 * 65535).sum(1) > 0)[0] if a is not None else []
+                if len(rows):
+                    tops.append(g["base_row"] - rows[0])
+        _CAP_TOP[avg, sc] = float(np.median(tops)) if tops else None
+    return _CAP_TOP[avg, sc]
+
+
+def _own_piece(piece, st, big, avg, gid, cap, base_row, inkw):
+    """Impression fonts: is a piece outside the main piece's box part of the capital? (Dec 21 2026)
+
+    One real impression can break where the metal was thin or badly inked: the left stroke
+    of a W, half an O, the bowl of a P. Unlike a neighbour's ink such a piece is of real size, lies
+    between the baseline and the top of the capitals, within the letter's measured ink
+    width, and is there in the average too."""
+    if cap is None or not inkw or st[4] < 0.03 * big:
+        return False
+    y0, y1 = st[1], st[1] + st[3]
+    slack = 0.08 * cap
+    if y0 < base_row - cap - slack or y1 > base_row + slack:
+        return False
+    a = cv2.imread(os.path.join(avg, f"avg_{gid}.png"), -1).astype(np.float32) / 65535
+    left = np.where((a > 0.5).any(0))[0]
+    if len(left) == 0 or st[0] < left[0] - 0.15 * inkw or st[0] + st[2] > left[0] + 1.15 * inkw:
+        return False
+    return float((a[piece] > 0.3).mean()) >= 0.6
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opts = dict(a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--") and "=" in a)
@@ -520,7 +559,11 @@ def main():
                 def inside(i):
                     cx_, cy_ = st[i, 0] + st[i, 2] / 2, st[i, 1] + st[i, 3] / 2
                     return bx0 - 0.1 * bw_ <= cx_ <= bx0 + 1.1 * bw_ and by0 - 0.1 * bh_ <= cy_ <= by0 + 1.1 * bh_
-                keepl = [i for i in keepl if i == mb or (inside(i) and st[i, 4] >= 0.02 * big)]
+                own = [i for i in keepl if i != mb and not inside(i)] if variant == "impression" and ch[0] != "I" else []   # an I is one stem: nothing of it can stand beside it
+                own = [i for i in own if _own_piece(lab == i, st[i], big, avg, gid, _cap_top(avg, ch), base_row, met_[ch]["inkw"] * up if ch in met_ else None)]
+                keepl = [i for i in keepl if i == mb or i in own or (inside(i) and st[i, 4] >= 0.02 * big)]
+                if own:
+                    print(f"{name}: kept {len(own)} separate piece(s) of the printed letter")
         mask = np.isin(lab, keepl)
         xs = np.where(mask.any(0))[0]; ys = np.where(mask.any(1))[0]
         if len(ys) == 0:

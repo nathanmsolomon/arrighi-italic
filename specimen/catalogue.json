@@ -6,8 +6,8 @@
    "A": {
     "text": "A",
     "features": [],
-    "impressions": 70,
-    "fidelity": 0.835
+    "impressions": 24,
+    "fidelity": 0.833
    },
    "B": {
     "text": "B",
@@ -82,8 +82,8 @@
    "K": {
     "text": "K",
     "features": [],
-    "impressions": 3,
-    "fidelity": 0.831
+    "impressions": 2,
+    "fidelity": 0.861
    },
    "L": {
     "text": "L",
@@ -151,11 +151,17 @@
     "impressions": 67,
     "fidelity": 0.821
    },
+   "W": {
+    "text": "W",
+    "features": [],
+    "impressions": null,
+    "fidelity": null
+   },
    "X": {
     "text": "X",
     "features": [],
-    "impressions": 4,
-    "fidelity": 0.552
+    "impressions": 1,
+    "fidelity": 0.817
    },
    "Y": {
     "text": "Y",
@@ -166,7 +172,7 @@
    "Z": {
     "text": "Z",
     "features": [],
-    "impressions": 17,
+    "impressions": 7,
     "fidelity": null
    },
    "a": {
@@ -178,8 +184,8 @@
    "agrave": {
     "text": "à",
     "features": [],
-    "impressions": 184,
-    "fidelity": 0.635
+    "impressions": 60,
+    "fidelity": 0.615
    },
    "b": {
     "text": "b",
@@ -214,22 +220,22 @@
    "e": {
     "text": "e",
     "features": [],
-    "impressions": 75,
-    "fidelity": 0.836
+    "impressions": 11,
+    "fidelity": 0.804
    },
    "e.flick": {
     "text": "e",
     "features": [
      "ss01"
     ],
-    "impressions": 75,
+    "impressions": 8,
     "fidelity": null
    },
    "egrave": {
     "text": "è",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.45
+    "fidelity": 0.415
    },
    "f": {
     "text": "f",
@@ -246,8 +252,8 @@
    "g_g": {
     "text": "gg",
     "features": [],
-    "impressions": 56,
-    "fidelity": 0.777
+    "impressions": 18,
+    "fidelity": 0.765
    },
    "h": {
     "text": "h",
@@ -399,6 +405,12 @@
     "impressions": 91,
     "fidelity": 0.778
    },
+   "w": {
+    "text": "w",
+    "features": [],
+    "impressions": null,
+    "fidelity": null
+   },
    "x": {
     "text": "x",
     "features": [],
@@ -492,8 +504,8 @@
    "f_f": {
     "text": "ﬀ",
     "features": [],
-    "impressions": 21,
-    "fidelity": 0.675
+    "impressions": 15,
+    "fidelity": 0.688
    },
    "f_i": {
     "text": "ﬁ",
@@ -548,7 +560,7 @@
    "hyphen": {
     "text": "-",
     "features": [],
-    "impressions": 145,
+    "impressions": 5,
     "fidelity": null
    },
    "period": {
@@ -578,7 +590,7 @@
    "question": {
     "text": "?",
     "features": [],
-    "impressions": 52,
+    "impressions": 16,
     "fidelity": null
    }
   },
@@ -597,14 +609,14 @@
   ]
  },
  "Arrighi 1524 Impression": {
-  "font_vs_print": 0.761,
+  "font_vs_print": 0.762,
   "print_vs_print": 0.735,
   "glyphs": {
    "A": {
     "text": "A",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.809
+    "fidelity": 0.796
    },
    "B": {
     "text": "B",
@@ -680,7 +692,7 @@
     "text": "K",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.774
+    "fidelity": 0.818
    },
    "L": {
     "text": "L",
@@ -748,11 +760,17 @@
     "impressions": 1,
     "fidelity": 0.779
    },
+   "W": {
+    "text": "W",
+    "features": [],
+    "impressions": 1,
+    "fidelity": null
+   },
    "X": {
     "text": "X",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.497
+    "fidelity": 0.826
    },
    "Y": {
     "text": "Y",
@@ -776,7 +794,7 @@
     "text": "à",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.591
+    "fidelity": 0.609
    },
    "b": {
     "text": "b",
@@ -812,7 +830,7 @@
     "text": "e",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.778
+    "fidelity": 0.782
    },
    "e.flick": {
     "text": "e",
@@ -826,7 +844,7 @@
     "text": "è",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.411
+    "fidelity": 0.463
    },
    "f": {
     "text": "f",
@@ -844,7 +862,7 @@
     "text": "gg",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.718
+    "fidelity": 0.733
    },
    "h": {
     "text": "h",
@@ -996,6 +1014,12 @@
     "impressions": 1,
     "fidelity": 0.781
    },
+   "w": {
+    "text": "w",
+    "features": [],
+    "impressions": 1,
+    "fidelity": null
+   },
    "x": {
     "text": "x",
     "features": [],
@@ -1090,7 +1114,7 @@
     "text": "ﬀ",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.59
+    "fidelity": 0.656
    },
    "f_i": {
     "text": "ﬁ",
@@ -1194,7 +1218,7 @@
   ]
  },
  "Arrighi 1526": {
-  "font_vs_print": 0.791,
+  "font_vs_print": 0.792,
   "print_vs_print": 0.728,
   "glyphs": {
    "A": {
@@ -1206,8 +1230,8 @@
    "B": {
     "text": "B",
     "features": [],
-    "impressions": 19,
-    "fidelity": 0.804
+    "impressions": 8,
+    "fidelity": 0.811
    },
    "C": {
     "text": "C",
@@ -1230,8 +1254,8 @@
    "F": {
     "text": "F",
     "features": [],
-    "impressions": 18,
-    "fidelity": 0.772
+    "impressions": 8,
+    "fidelity": 0.785
    },
    "G": {
     "text": "G",
@@ -1284,8 +1308,8 @@
    "R": {
     "text": "R",
     "features": [],
-    "impressions": 62,
-    "fidelity": 0.779
+    "impressions": 30,
+    "fidelity": 0.773
    },
    "S": {
     "text": "S",
@@ -1305,11 +1329,17 @@
     "impressions": 62,
     "fidelity": 0.842
    },
+   "W": {
+    "text": "W",
+    "features": [],
+    "impressions": null,
+    "fidelity": null
+   },
    "a": {
     "text": "a",
     "features": [],
-    "impressions": 56,
-    "fidelity": 0.841
+    "impressions": 6,
+    "fidelity": 0.805
    },
    "b": {
     "text": "b",
@@ -1338,8 +1368,8 @@
    "e": {
     "text": "e",
     "features": [],
-    "impressions": 65,
-    "fidelity": 0.807
+    "impressions": 14,
+    "fidelity": 0.825
    },
    "f": {
     "text": "f",
@@ -1374,8 +1404,8 @@
    "m": {
     "text": "m",
     "features": [],
-    "impressions": 65,
-    "fidelity": 0.632
+    "impressions": 8,
+    "fidelity": 0.653
    },
    "n": {
     "text": "n",
@@ -1423,13 +1453,7 @@
     "text": "u",
     "features": [],
     "impressions": 226,
-    "fidelity": 0.772
-   },
-   "v": {
-    "text": "v",
-    "features": [],
-    "impressions": 5,
-    "fidelity": 0.575
+    "fidelity": 0.736
    },
    "x": {
     "text": "x",
@@ -1549,7 +1573,7 @@
  },
  "Arrighi 1526 Impression": {
   "font_vs_print": 0.776,
-  "print_vs_print": 0.728,
+  "print_vs_print": 0.727,
   "glyphs": {
    "A": {
     "text": "A",
@@ -1561,7 +1585,7 @@
     "text": "B",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.787
+    "fidelity": 0.771
    },
    "C": {
     "text": "C",
@@ -1585,7 +1609,7 @@
     "text": "F",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.728
+    "fidelity": 0.726
    },
    "G": {
     "text": "G",
@@ -1639,7 +1663,7 @@
     "text": "R",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.782
+    "fidelity": 0.757
    },
    "S": {
     "text": "S",
@@ -1659,11 +1683,17 @@
     "impressions": 1,
     "fidelity": 0.832
    },
+   "W": {
+    "text": "W",
+    "features": [],
+    "impressions": 1,
+    "fidelity": null
+   },
    "a": {
     "text": "a",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.806
+    "fidelity": 0.795
    },
    "b": {
     "text": "b",
@@ -1693,7 +1723,7 @@
     "text": "e",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.81
+    "fidelity": 0.794
    },
    "f": {
     "text": "f",
@@ -1729,7 +1759,7 @@
     "text": "m",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.656
+    "fidelity": 0.724
    },
    "n": {
     "text": "n",
@@ -1777,13 +1807,7 @@
     "text": "u",
     "features": [],
     "impressions": 1,
-    "fidelity": 0.745
-   },
-   "v": {
-    "text": "v",
-    "features": [],
-    "impressions": 1,
-    "fidelity": 0.545
+    "fidelity": 0.729
    },
    "x": {
     "text": "x",

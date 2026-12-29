@@ -1,0 +1,380 @@
+{
+ "Arrighi 1524": {
+  "A": {
+   "book": "Coryciana",
+   "impressions_seen": 73,
+   "impressions_used": 24,
+   "used": [
+    "n0002/0010.png",
+    "n0002/0035.png",
+    "n0002/0038.png",
+    "n0003/0189.png",
+    "n0011/0011.png",
+    "n0023/0135.png",
+    "n0046/0155.png",
+    "n0067/0009.png",
+    "n0101/0107.png",
+    "n0109/0106.png",
+    "n0137/0066.png",
+    "n0141/0090.png",
+    "n0162/0096.png",
+    "n0195/0038.png",
+    "n0203/0040.png",
+    "n0221/0017.png",
+    "n0231/0181.png",
+    "n0235/0050.png",
+    "n0249/0128.png",
+    "n0260/0021.png",
+    "n0265/0153.png",
+    "n0269/0214.png",
+    "n0277/0104.png",
+    "n0277/0149.png"
+   ]
+  },
+  "K": {
+   "book": "Coryciana",
+   "impressions_seen": 3,
+   "impressions_used": 2,
+   "used": [
+    "n0010/0111.png",
+    "n0254/0294.png"
+   ]
+  },
+  "hyphen": {
+   "book": "Coryciana",
+   "impressions_seen": 17,
+   "impressions_used": 5,
+   "used": [
+    "n0001/0069.png",
+    "n0002/0325.png",
+    "n0002/0346.png",
+    "n0007/0366.png",
+    "n0009/0282.png"
+   ]
+  },
+  "question": {
+   "book": "Coryciana",
+   "impressions_seen": 52,
+   "impressions_used": 16,
+   "used": [
+    "n0003/0003.png",
+    "n0036/0193.png",
+    "n0045/0169.png",
+    "n0057/0259.png",
+    "n0077/0013.png",
+    "n0124/0090.png",
+    "n0132/0021.png",
+    "n0157/0150.png",
+    "n0176/0180.png",
+    "n0183/0282.png",
+    "n0214/0001.png",
+    "n0223/0136.png",
+    "n0244/0083.png",
+    "n0255/0319.png",
+    "n0265/0015.png",
+    "n0265/0084.png"
+   ]
+  },
+  "f_f": {
+   "book": "Coryciana",
+   "impressions_seen": 21,
+   "impressions_used": 15,
+   "used": [
+    "n0033/r0208.png",
+    "n0055/r0182.png",
+    "n0058/r0200.png",
+    "n0066/r0267.png",
+    "n0086/r0189.png",
+    "n0142/r0317.png",
+    "n0145/r0253.png",
+    "n0147/r0220.png",
+    "n0159/r0275.png",
+    "n0198/r0308.png",
+    "n0203/r0221.png",
+    "n0244/r0267.png",
+    "n0251/r0246.png",
+    "n0251/r0259.png",
+    "n0275/r0280.png"
+   ]
+  },
+  "Z": {
+   "book": "Epistola",
+   "impressions_seen": 13,
+   "impressions_used": 7,
+   "used": [
+    "n0082/0006.png",
+    "n0095/0004.png",
+    "n0109/0005.png",
+    "n0139/0175.png",
+    "n0222/0008.png",
+    "n0224/0020.png",
+    "n0248/0016.png"
+   ]
+  },
+  "g_g": {
+   "book": "Epistola",
+   "impressions_seen": 56,
+   "impressions_used": 18,
+   "used": [
+    "n0007/s00670025.png",
+    "n0007/s00670026.png",
+    "n0008/s00670016.png",
+    "n0014/s00670009.png",
+    "n0015/s00670013.png",
+    "n0018/s00670016.png",
+    "n0020/s00670022.png",
+    "n0028/s00670011.png",
+    "n0053/s00670004.png",
+    "n0143/s00670004.png",
+    "n0199/s00670009.png",
+    "n0201/s00670008.png",
+    "n0207/s00670016.png",
+    "n0229/s00670006.png",
+    "n0232/s00670017.png",
+    "n0258/s00670008.png",
+    "n0260/s00670011.png",
+    "n0269/s00670012.png"
+   ]
+  },
+  "agrave": {
+   "book": "Epistola",
+   "impressions_seen": 184,
+   "impressions_used": 60,
+   "used": [
+    "n0007/0000.png",
+    "n0009/0002.png",
+    "n0009/0004.png",
+    "n0010/0003.png",
+    "n0013/0002.png",
+    "n0013/0007.png",
+    "n0027/0004.png",
+    "n0027/0009.png",
+    "n0030/0003.png",
+    "n0046/0001.png",
+    "n0056/0003.png",
+    "n0060/0005.png",
+    "n0064/0001.png",
+    "n0079/0008.png",
+    "n0087/0003.png",
+    "n0089/0003.png",
+    "n0091/0002.png",
+    "n0091/0003.png",
+    "n0094/0000.png",
+    "n0098/0004.png",
+    "n0114/0001.png",
+    "n0121/0000.png",
+    "n0125/0001.png",
+    "n0126/0000.png",
+    "n0133/0001.png",
+    "n0145/0000.png",
+    "n0175/0003.png",
+    "n0178/0003.png",
+    "n0185/0007.png",
+    "n0185/0008.png",
+    "n0186/0004.png",
+    "n0189/0000.png",
+    "n0193/0001.png",
+    "n0196/0000.png",
+    "n0199/0005.png",
+    "n0201/0002.png",
+    "n0201/0003.png",
+    "n0201/0007.png",
+    "n0201/0008.png",
+    "n0202/0002.png",
+    "n0213/0002.png",
+    "n0216/0000.png",
+    "n0216/0001.png",
+    "n0216/0004.png",
+    "n0218/0003.png",
+    "n0219/0001.png",
+    "n0219/0003.png",
+    "n0220/0002.png",
+    "n0226/0000.png",
+    "n0229/0002.png",
+    "n0235/0005.png",
+    "n0237/0003.png",
+    "n0239/0006.png",
+    "n0243/0006.png",
+    "n0244/0000.png",
+    "n0244/0002.png",
+    "n0245/0002.png",
+    "n0257/0000.png",
+    "n0257/0005.png",
+    "n0265/0005.png"
+   ]
+  },
+  "egrave": {
+   "book": "Sophonisba",
+   "impressions_seen": 1,
+   "impressions_used": 1,
+   "used": [
+    "n0054/0003.png"
+   ],
+   "ink_level": 0.9
+  },
+  "X": {
+   "book": "Coryciana",
+   "impressions_seen": 1,
+   "impressions_used": 1,
+   "used": [
+    "n0277/0206.png"
+   ]
+  },
+  "e": {
+   "book": "Coryciana",
+   "impressions_seen": 81,
+   "impressions_used": 11,
+   "used": [
+    "n0002/0142.png",
+    "n0008/0031.png",
+    "n0009/0125.png",
+    "n0087/0209.png",
+    "n0099/0064.png",
+    "n0103/0197.png",
+    "n0182/0032.png",
+    "n0203/0118.png",
+    "n0203/0146.png",
+    "n0253/0278.png",
+    "n0259/0151.png"
+   ],
+   "ink_level": 0.9
+  },
+  "e.flick": {
+   "book": "Coryciana",
+   "impressions_seen": 90,
+   "impressions_used": 8,
+   "used": [
+    "n0061/0213.png",
+    "n0074/0238.png",
+    "n0097/0014.png",
+    "n0111/0045.png",
+    "n0145/0052.png",
+    "n0178/0161.png",
+    "n0215/0014.png",
+    "n0274/0087.png"
+   ],
+   "ink_level": 0.9
+  }
+ },
+ "Arrighi 1526": {
+  "B": {
+   "book": "Apologi",
+   "impressions_seen": 19,
+   "impressions_used": 8,
+   "used": [
+    "n0013/0201.png",
+    "n0014/0132.png",
+    "n0027/0075.png",
+    "n0032/0194.png",
+    "n0039/0228.png",
+    "n0044/0327.png",
+    "n0046/0119.png",
+    "n0061/0266.png"
+   ]
+  },
+  "F": {
+   "book": "Apologi",
+   "impressions_seen": 18,
+   "impressions_used": 8,
+   "used": [
+    "n0011/0021.png",
+    "n0011/0177.png",
+    "n0014/0212.png",
+    "n0020/0231.png",
+    "n0023/0251.png",
+    "n0023/0395.png",
+    "n0078/0171.png",
+    "n0103/0317.png"
+   ]
+  },
+  "e": {
+   "book": "Apologi",
+   "impressions_seen": 90,
+   "impressions_used": 14,
+   "used": [
+    "n0013/0251.png",
+    "n0023/0286.png",
+    "n0035/0115.png",
+    "n0041/0226.png",
+    "n0047/0077.png",
+    "n0048/0106.png",
+    "n0050/0068.png",
+    "n0063/0009.png",
+    "n0081/0127.png",
+    "n0081/0223.png",
+    "n0081/0226.png",
+    "n0094/0035.png",
+    "n0095/0003.png",
+    "n0100/0417.png"
+   ]
+  },
+  "a": {
+   "book": "Apologi",
+   "impressions_seen": 79,
+   "impressions_used": 6,
+   "used": [
+    "n0011/0223.png",
+    "n0048/0274.png",
+    "n0073/0184.png",
+    "n0083/0109.png",
+    "n0086/0283.png",
+    "n0094/0384.png"
+   ]
+  },
+  "R": {
+   "book": "Apologi",
+   "impressions_seen": 92,
+   "impressions_used": 30,
+   "used": [
+    "n0011/0205.png",
+    "n0012/0362.png",
+    "n0014/0215.png",
+    "n0016/0141.png",
+    "n0028/0031.png",
+    "n0031/0265.png",
+    "n0036/0152.png",
+    "n0036/0175.png",
+    "n0036/0183.png",
+    "n0036/0203.png",
+    "n0037/0370.png",
+    "n0041/0311.png",
+    "n0044/0120.png",
+    "n0045/0381.png",
+    "n0049/0415.png",
+    "n0063/0119.png",
+    "n0063/0377.png",
+    "n0066/0290.png",
+    "n0066/0390.png",
+    "n0069/0356.png",
+    "n0070/0035.png",
+    "n0075/0069.png",
+    "n0075/0246.png",
+    "n0076/0227.png",
+    "n0078/0170.png",
+    "n0101/0174.png",
+    "n0107/0107.png",
+    "n0111/0054.png",
+    "n0111/0207.png",
+    "n0111/0374.png"
+   ]
+  },
+  "m": {
+   "book": "Apologi",
+   "impressions_seen": 100,
+   "impressions_used": 8,
+   "used": [
+    "n0013/0140.png",
+    "n0026/0380.png",
+    "n0046/0051.png",
+    "n0070/0076.png",
+    "n0080/0153.png",
+    "n0088/0278.png",
+    "n0102/0364.png",
+    "n0113/0196.png"
+   ]
+  },
+  "v": {
+   "removed": "averaged from capital V and P of the small type in the margins; the Apologi has no v"
+  }
+ }
+}

@@ -14,17 +14,17 @@ on his pages, not redrawn.
 
 ![Arrighi 1526 specimen](specimen/Arrighi1526_specimen.png)
 
-**Version 0.920: a preview.** There are enough letters to set text in the languages the books
-used (Latin and Italian). The gaps are listed below.
+There are enough letters to set text in the languages the books used (Latin and Italian). The
+gaps are listed below.
 
 ## The fonts
 
 | Family | Base book | Body (line pitch) | Glyphs | Fidelity: font vs print (print vs print) |
 |---|---|---|---|---|
-| Arrighi 1524 | *Coryciana*, Rome 1524 (Seville copy); Trissino's *Epistola* and *Sophonisba*, Vicenza 1529 (Getty copies) | ~18.5 pt | 99 | **0.787** (0.735) |
-| Arrighi 1524 Impression | the same | ~18.5 pt | 99 | **0.761** (0.735) |
-| Arrighi 1526 | Collenuccio, *Apologi*, Rome 1526 (BNC Firenze copy) | ~22.7 pt | 55 | **0.788** (0.728) |
-| Arrighi 1526 Impression | the same | ~22.7 pt | 55 | **0.776** (0.728) |
+| Arrighi 1524 | *Coryciana*, Rome 1524 (Seville copy); Trissino's *Epistola* and *Sophonisba*, Vicenza 1529 (Getty copies) | ~18.5 pt | 101 | **0.787** (0.735) |
+| Arrighi 1524 Impression | the same | ~18.5 pt | 101 | **0.762** (0.735) |
+| Arrighi 1526 | Collenuccio, *Apologi*, Rome 1526 (BNC Firenze copy) | ~22.7 pt | 55 | **0.792** (0.728) |
+| Arrighi 1526 Impression | the same | ~22.7 pt | 55 | **0.776** (0.727) |
 
 Each font comes in two versions:
 
@@ -46,18 +46,20 @@ measurement and for the one source where the font scores lower.
 ## Partial fonts, on purpose
 
 Nothing is invented. A sort that never printed, or that printed too rarely or too badly to
-average, is **missing**: it is not drawn, composed from other letters, or mirrored. The
+average, is **missing**: it is not drawn or mirrored. The only stand-ins are the ones printers of
+the time used: W is two V’s set close (and w two v’s in Arrighi 1524). Arrighi 1526 has no J, U or v:
+J gives the font's I, U its V, and v its u, as the *Apologi* itself prints (*uidebatur*). The
 catalogue ([specimen/Arrighi_catalogue.pdf](specimen/Arrighi_catalogue.pdf)) shows every glyph,
 the number of impressions it was averaged from, its fidelity, and what each font lacks.
 [fonts/COVERAGE.md](fonts/COVERAGE.md) lists the characters as text.
 
 - **Neither font has figures or !.** The books print too few of them, or none.
 - **Arrighi 1524** lacks nothing else a Latin or Italian text of the time calls for. The italic capitals of this period are
-  upright roman-style capitals, as printed. Its weakest glyphs are è (a single impression,
-  0.45), ò, à and Trissino's ὲ (0.57 to 0.66), ſ and ſi (0.54 and 0.60: long, thin strokes),
-  Q (one impression) and X (four impressions, 0.57).
-- **Arrighi 1526** also lacks Q X Y Z j k z, the accented vowels, ; : ( & and ’. Its weakest
-  glyphs are v, m and ff (0.60 to 0.64).
+  upright roman-style capitals, as printed. Its weakest glyphs are è (a single impression),
+  ò, à and Trissino's ὲ, ſ and ſi (long, thin strokes),
+  Q and X (one each).
+- **Arrighi 1526** also lacks Q X Y Z j k v w z, the accented vowels, ; : ( & and ’. Its weakest
+  glyph is ff.
 
 ## Using the fonts
 
@@ -119,6 +121,13 @@ they are averages of the printed letters, not redrawings.
 
 ## Changes
 
+- **1.000** (December 2026): first full release. Eighteen glyphs rebuilt, because blotted, broken or wrongly labelled
+  impressions had crept into their averages: among them the e of both fonts, whose eye had closed, and the question
+  mark, double hyphen, è and ff of Arrighi 1524. The v of Arrighi 1526 is removed: it had been averaged from capital
+  V's and P's of the smaller type in the book's margins, and the book has no v. Letters set much too tight or too loose are respaced, above all the f
+  of Arrighi 1524 and the capitals of Arrighi 1526. Both fonts now stand on the baseline (they sat 54 and 81 units
+  below it). New stand-ins: W in both fonts, w in Arrighi 1524, J, U and v in Arrighi 1526. These changes were set into the finished
+  fonts, so a plain run of the scripts does not reproduce them.
 - **0.920** (December 2026): no more ink wedges where two strokes nearly meet. The tracing step that restores faint
   hairlines used to fill the narrow gap between close strokes, capping a stroke with a small
   diamond or joining two strokes. A dozen letters in the two fonts lose such a wedge; nothing else changes.

@@ -56,6 +56,8 @@ def inventory(path):
     for u, g in sorted(cmap.items()):
         if u == 0x20 or g == ".notdef" or 0xE000 <= u <= 0xF8FF:
             continue
+        if chr(u) in "JUv" and g == cmap.get(ord({"J": "I", "U": "V", "v": "u"}[chr(u)])):   # stand-in, shown under its own letter
+            continue
         if t["hmtx"][g][0] == 0:  # zero-width stand-in (U+0300, U+0303, U+A76B): reached through a ligature
             continue
         items.setdefault(g, (chr(u), ()))
@@ -124,6 +126,7 @@ def main():
                 ch = unicodedata.normalize("NFC", ch)
                 if ch in c:
                     vn[ch] = c[ch]
+        REP = json.load(open(os.path.join(ROOT, "scripts", "repairs.json"), encoding="utf-8")).get("Arrighi " + key[:4], {})   # 1.000: rebuilt letters
         fid = json.load(open(os.path.join(ROOT, "work", "fidelity", key + ".json"), encoding="utf-8"))
         rows = {}
         cells = []
@@ -136,6 +139,8 @@ def main():
                 k = n[sN]
             else:
                 k = vn.get(sN)
+            if REP.get(g, {}).get("impressions_used"):
+                k = REP[g]["impressions_used"]
             f = fid["glyphs"].get(g, {}).get("font")
             rows[g] = {"text": s, "features": list(feats), "impressions": 1 if imp else k, "fidelity": f}
             name = ("U+" + f"{ord(s):04X}") if len(s) == 1 else esc(s)
@@ -171,7 +176,7 @@ def main():
             fe = '("liga", ' + ", ".join(f'"{x}"' for x in feats) + ")" if feats else '("liga",)'
             if label:
                 S.append(f"#v(3mm) #lab[{esc(label)}]")
-            S.append(f'#block(above: 1.5mm, below: 2.5mm)[#text(font: "{fam}", size: 26pt, features: {fe}, "{lit(text)}")]')
+            S.append(f'#block(above: 5mm, below: 2.5mm)[#text(font: "{fam}", size: 26pt, features: {fe}, "{lit(text)}")]')
         S.append("#v(3mm) #lab[The same text at about actual size]")
         prose, on = [], False   # the book lines: a label with a year, and the unlabelled lines after it
         for label, text, feats in LINES[key[:4]]:
@@ -179,7 +184,7 @@ def main():
                 on = any(ch.isdigit() for ch in label)
             if on and not feats:
                 prose.append(text)
-        S.append(f'#block(above: 1.5mm)[#text(font: "{fam}", size: {18.5 if key[:4] == "1524" else 22.7}pt, features: ("liga",))[' + esc(" ".join(prose)) + "]]")
+        S.append(f'#block(above: 4.5mm)[#text(font: "{fam}", size: {18.5 if key[:4] == "1524" else 22.7}pt, features: ("liga",))[' + esc(" ".join(prose)) + "]]")
         S.append("#pagebreak(weak: true)")
     open(os.path.join(sp, "specimen.typ"), "w", encoding="utf-8", newline="\n").write("\n".join(S) + "\n")
     for h, k, m in summary:

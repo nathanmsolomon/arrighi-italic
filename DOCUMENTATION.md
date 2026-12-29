@@ -65,6 +65,12 @@ with potrace. Traced and curve-fitted outlines were compared and looked the same
 kept. In Arrighi 1526, the i's dot (which sits slightly differently on every impression and so
 averages faint) is kept at half its own peak density. Nothing is drawn by hand.
 
+**Corrections in 1.000.** Every glyph was looked at beside its impressions. Those that were blotted, broken or closed up
+were averaged again from the good impressions only, leaving out the ones that were over-inked, damaged, or another
+letter (one of the 13 impressions of Z was a Σ). Their Impression versions take a clean impression from the same set.
+`scripts/repairs.json` lists them. They were set into the finished fonts, so a plain run of the scripts does not
+reproduce them.
+
 ## 5. Spacing and body
 
 Sidebearings are solved from pairs of neighbouring letters measured on the pages
@@ -73,6 +79,10 @@ written beside it in a `spacing_overrides.json` (for example the Coryciana's spa
 verse-ending full stop, or sorts with no measured neighbours, which take their sides from the
 corresponding plain letters). The body is the measured line pitch, set solid: 103.2 px on the
 Coryciana pages, 189 px on the *Apologi*; the word space is measured the same way.
+
+In 1.000, letters that the measured pairs had left far too tight or too loose were given even spacing, judged from the
+shape of their sides against the well-measured letters of the same font. All glyphs were raised by the same amount
+(54 units in Arrighi 1524, 81 in Arrighi 1526), so that the letters stand on the baseline.
 
 ## 6. Checking
 
@@ -93,11 +103,11 @@ with other books scaled by their median x-height.
 
 | Font | Measured on | Font vs print | Print vs print | Glyphs measured (of those in the catalogue) |
 |---|---|---|---|---|
-| Arrighi 1524 | *Coryciana* (Seville), *Epistola* and *Sophonisba* (Getty; Vicenza forms with ss03) | **0.787** | 0.735 | 83 of 94 |
-| Arrighi 1526 | *Apologi* (BNC Firenze) | **0.788** | 0.728 | 49 of 53 |
-| Arrighi 1526 | *Specchio di Esopo* (Google scan), on its own | 0.749 | 0.813 | 44 |
-| Arrighi 1524 Impression | as Arrighi 1524 | **0.761** | 0.735 | 83 of 94 |
-| Arrighi 1526 Impression | *Apologi* | **0.776** | 0.728 | 49 of 53 |
+| Arrighi 1524 | *Coryciana* (Seville), *Epistola* and *Sophonisba* (Getty; Vicenza forms with ss03) | **0.787** | 0.735 | 83 of 96 |
+| Arrighi 1526 | *Apologi* (BNC Firenze) | **0.792** | 0.728 | 48 of 53 |
+| Arrighi 1526 | *Specchio di Esopo* (Google scan), on its own | 0.748 | 0.813 | 44 |
+| Arrighi 1524 Impression | as Arrighi 1524 | **0.762** | 0.735 | 83 of 96 |
+| Arrighi 1526 Impression | *Apologi* | **0.776** | 0.727 | 48 of 53 |
 
 Punctuation, the apostrophe and the double hyphen are too small to measure this way. The swash C,
 the flicked e and Z have no OCR labels to measure them against.
@@ -119,17 +129,23 @@ averaged letter is kept, so a speck from the next line or a neighbour's edge dro
 is smoothed or repaired: the impression's own grain, ink spread and wear stay. Sidebearings, body
 and italic angle are the averaged font's, so the two versions set line for line alike.
 
-Every chosen impression overlaps its average by 0.68 or more (`work/impression/review_*.png`
+As first chosen, every impression overlapped its average by 0.68 or more (`work/impression/review_*.png`
 put each over its average). The lowest are Arrighi 1524's ff, f and j (0.68 to 0.72, a tail or
-stem a little broken in that impression) and Arrighi 1526's v (0.70). An impression can be
-replaced by another real one after review (`work/impression/picks.json`); none has been yet.
+stem a little broken in that impression). An impression can be
+replaced by another real one after review (`work/impression/picks.json`). In 1.000 the rebuilt letters (section 4) take a clean impression from their chosen
+copies instead.
 
 ## 7. What is missing
 
 See [fonts/COVERAGE.md](fonts/COVERAGE.md) for each font's characters. Not in either font: arabic
-figures. Arrighi 1524: & has three impressions, K three, Q and X one to four. Arrighi 1526: ( ' ; :
-J K Q X Y Z j k z, ffi, the q; sort; ff and œ are thin (11 to 13 impressions); single-impression
+figures. Arrighi 1524: & has three impressions, K two, Q and X one each. Arrighi 1526: ( ' ; :
+K Q X Y Z j k v w z, ffi, the q; sort; ff and œ are thin (11 to 13 impressions); single-impression
 sorts were left out. Trissino's capitals Σ Ʒ Є appear only on the 1529 specimen sheet and are left out of this version. A sort is added only when enough real impressions of it are found.
+
+The stand-ins are the ones printers of the time used: W is two V's set close, in both fonts, and w two v's in
+Arrighi 1524; in Arrighi 1526 J gives the I, U the V and v the u. The *Apologi* prints u for v throughout (*uidebatur*,
+*ciuitas*). Up to 0.920 the font had a "v", averaged from five impressions that turned out to be capital V's and P's of the
+smaller type in the margins; it is gone.
 
 ## 8. Rebuilding
 

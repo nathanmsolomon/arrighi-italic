@@ -1,4 +1,10 @@
 {
+ "release": {
+  "version": "1.200",
+  "describe_clean": "Reconstructed from William Caslon's specimen sheet of 1734 (McGill University Library, 600 ppi) with his 1764-85 specimens and books printed in the same cut. Each glyph is the registered average of many real impressions. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "describe_impression": "Reconstructed from William Caslon's specimen sheet of 1734 (McGill University Library, 600 ppi) with his 1764-85 specimens and books printed in the same cut. Each glyph is one typical real impression. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "_why": "1.1 (Dec 4 2026): hairline gap-fill wedges removed. 1.2 (Dec 22 2026): flagged letters rebuilt from checked impressions"
+ },
  "name": "caslon",
  "description": "Reconstructed from William Caslon's 1734 specimen sheet (McGill University Library copies, 600 ppi). Each glyph is the registered average of every impression on three copies; spacing solved from printed neighbours. 1000 units = measured Pica body.",
  "win_meta": false,

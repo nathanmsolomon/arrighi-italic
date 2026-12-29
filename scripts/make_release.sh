@@ -5,7 +5,7 @@
 # No scans, OCR output, cut letters or averages; no HANDOFF/CLAUDE notes; no git history from here.
 # Nothing is published by this script: the release folder is a local git repo to review first.
 #   REPO_URL  the public repo's address (goes into the fonts' name records)
-#   VERSION   font version (0.900 = preview)
+#   VERSION   font version
 #   COLUMBIA=1  keep Σ Ʒ Є, which come only from Columbia's 1529 specimen-sheet scan: set it only
 #               once Columbia's terms of use for a derived font are confirmed (default: left out)
 # Run from Git Bash:  sh scripts/make_release.sh
@@ -17,7 +17,7 @@ L=../_typelib
 OCR=../"Ligature OCR"
 REPO_URL=${REPO_URL:-https://github.com/nathanmsolomon/arrighi-italic}
 REPO=$(basename "$REPO_URL")
-VERSION=${VERSION:-0.910}   # 0.910 (Dec 2): + the Impression versions
+VERSION=${VERSION:-1.000}   # 1.000 (Dec 29): fix round, baseline, stand-ins
 COLUMBIA=${COLUMBIA:-0}
 mkdir -p $R
 rm -rf $R/fonts $R/specimen $R/scripts $R/lib $R/work

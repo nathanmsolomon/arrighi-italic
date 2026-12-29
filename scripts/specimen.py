@@ -25,7 +25,7 @@ LINES = {
         ("Trissino, Vicenza 1529", "Giω Giωrgiω Tri" + S + S + "inω a l’illu" + S + "tri" + S + S + "imi", {"ss03": True}),
     ],
     "1526": [
-        ("Lowercase", "abcdefghilmnopqrstuvxy " + S, {}),
+        ("Lowercase", "abcdefghilmnopqrstuxy " + S, {}),
         ("Capitals", "ABCDEFGHILMNOPRSTV", {}),
         ("Sorts and ligatures", S + "t " + S + "i fi ff ffi ct æ œ ) . , - ?", {}),
         ("Collenuccio, Apologi, 1526", "trin" + S + "ecus. MIS. Recte tu quide Sophia, " + S + "ed", {}),
