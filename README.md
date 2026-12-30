@@ -121,6 +121,9 @@ they are averages of the printed letters, not redrawings.
 
 ## Changes
 
+- **1.0.1** (December 2026): no letter changes its look. The W of the Impression fonts, two V's set close, had overlapping
+  outlines, which could leave small gaps in cutting or engraving software; it is now one outline.
+  The box shown for a missing character is an open box again, not a black one.
 - **1.000** (December 2026): first full release. Eighteen glyphs rebuilt, because blotted, broken or wrongly labelled
   impressions had crept into their averages: among them the e of both fonts, whose eye had closed, and the question
   mark, double hyphen, è and ff of Arrighi 1524. The v of Arrighi 1526 is removed: it had been averaged from capital

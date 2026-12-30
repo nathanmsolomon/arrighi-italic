@@ -17,7 +17,7 @@ L=../_typelib
 OCR=../"Ligature OCR"
 REPO_URL=${REPO_URL:-https://github.com/nathanmsolomon/arrighi-italic}
 REPO=$(basename "$REPO_URL")
-VERSION=${VERSION:-1.000}   # 1.000 (Dec 29): fix round, baseline, stand-ins
+VERSION=${VERSION:-1.010}   # 1.000 (Dec 29): fix round, baseline, stand-ins
 COLUMBIA=${COLUMBIA:-0}
 mkdir -p $R
 rm -rf $R/fonts $R/specimen $R/scripts $R/lib $R/work
